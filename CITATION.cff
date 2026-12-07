@@ -4,6 +4,14 @@ type: software
 title: "obelisk-hunt: Discovery, forensic audit, and decontamination reference for Clonal_eCLIP_Obelisk_1003nt"
 version: "1.0.1"
 date-released: "2026-12-07"
+doi: "10.5281/zenodo.24951225"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24951225"
+    description: "Zenodo Concept DOI (resolves to latest version)"
+  - type: doi
+    value: "10.5281/zenodo.24951226"
+    description: "Zenodo Version DOI for v1.0.1"
 license: MIT
 repository-code: "https://github.com/Transcendenceia/obelisk-hunt"
 authors:
@@ -32,4 +40,5 @@ preferred-citation:
       email: "marlon@trascendent.es"
   year: 2026
   month: 12
+  doi: "10.5281/zenodo.24951225"
   url: "https://github.com/Transcendenceia/obelisk-hunt"

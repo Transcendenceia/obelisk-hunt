@@ -3,6 +3,7 @@
 **Author:** Jhon Marlon Basayo Del Castillo (Independent Researcher, Trascendent, Vila-real, Spain; `marlon@trascendent.es`) · analysis assisted by an AI agent (Angie / OpenClaw)  
 **Date:** 2026-12-07  
 **Article type:** Brief Communication / Technical Note (Preprint)  
+**Archival DOI:** [`10.5281/zenodo.24951225`](https://doi.org/10.5281/zenodo.24951225) (`v1.0.1`: `10.5281/zenodo.24951226`)  
 **Code & Decontamination Resource:** [`github.com/Transcendenceia/obelisk-hunt`](https://github.com/Transcendenceia/obelisk-hunt) (Rust CLI, reproducible statistics scripts, drop-in decontamination FASTA, and RT-PCR validation primers)
 
 ---
@@ -132,7 +133,7 @@ This investigation is strictly computational and relies on public sequencing arc
 
 ## Data and Code Availability
 
-All Rust source code (`src/`), canonical and junction-padded decontamination FASTA files (`decontamination/`), RT-PCR primer specifications (`decontamination/rt_pcr_primers.tsv`), raw scan outputs (`data/`), ViennaRNA folding outputs (`data/viennarna_folding.json`), figure-generation scripts (`scripts/generate_figures.py`), and offline deterministic verification scripts (`scripts/reproduce_all_stats.py`, `scripts/fold_viennarna.py`) are publicly archived at [`https://github.com/Transcendenceia/obelisk-hunt`](https://github.com/Transcendenceia/obelisk-hunt).
+All Rust source code (`src/`), canonical and junction-padded decontamination FASTA files (`decontamination/`), RT-PCR primer specifications (`decontamination/rt_pcr_primers.tsv`), raw scan outputs (`data/`), ViennaRNA folding outputs (`data/viennarna_folding.json`), figure-generation scripts (`scripts/generate_figures.py`), and offline deterministic verification scripts (`scripts/reproduce_all_stats.py`, `scripts/fold_viennarna.py`) are publicly archived at [`https://github.com/Transcendenceia/obelisk-hunt`](https://github.com/Transcendenceia/obelisk-hunt) and permanently preserved on Zenodo (DOI: [`10.5281/zenodo.24951225`](https://doi.org/10.5281/zenodo.24951225)).
 
 ---
 

@@ -77,7 +77,7 @@
   #set par(justify: false, leading: 0.45em)
   #text(size: 10pt, weight: "bold")[Jhon Marlon Basayo Del Castillo#super[1,\*]] \
   #text(size: 8.6pt, fill: rgb("#475569"))[
-    #super[1] Independent Researcher, Trascendent, Vila-real, Spain #h(0.8em) | #h(0.8em) Date: 2026-12-07 \
+    #super[1] Independent Researcher, Trascendent, Vila-real, Spain #h(0.8em) | #h(0.8em) Date: 2026-12-07 #h(0.8em) | #h(0.8em) DOI: #link("https://doi.org/10.5281/zenodo.24951225")[`10.5281/zenodo.24951225`] \
     #super[\*] Correspondence: `marlon@trascendent.es` #h(0.8em) | #h(0.8em) Repository: #link("https://github.com/Transcendenceia/obelisk-hunt")[`github.com/Transcendenceia/obelisk-hunt`]
   ]
 ]
@@ -250,7 +250,7 @@ This investigation is strictly computational and relies on public sequencing arc
 
 = Data, Code Availability, and Disclosures
 
-All Rust source code (`src/`), canonical and junction-padded decontamination FASTA files (`decontamination/`), RT-PCR primer specifications (`decontamination/rt_pcr_primers.tsv`), raw scan outputs (`data/`), ViennaRNA folding outputs (`data/viennarna_folding.json`), figure-generation scripts (`scripts/generate_figures.py`), and offline deterministic verification scripts (`scripts/reproduce_all_stats.py`, `scripts/fold_viennarna.py`) are publicly archived at #link("https://github.com/Transcendenceia/obelisk-hunt")[`https://github.com/Transcendenceia/obelisk-hunt`]. #strong[Competing interests:] The author declares no competing financial interests. #strong[AI-assisted tooling disclosure:] Large-language-model-assisted software engineering and data-audit tooling (Angie / OpenClaw) was used under human supervision to implement the Rust scanner, automate statistical reproducibility checks, and draft manuscript text; all numerical claims, alignments, thermodynamic calculations, and citations were independently verified against raw public archives and deterministic offline scripts.
+All Rust source code (`src/`), canonical and junction-padded decontamination FASTA files (`decontamination/`), RT-PCR primer specifications (`decontamination/rt_pcr_primers.tsv`), raw scan outputs (`data/`), ViennaRNA folding outputs (`data/viennarna_folding.json`), figure-generation scripts (`scripts/generate_figures.py`), and offline deterministic verification scripts (`scripts/reproduce_all_stats.py`, `scripts/fold_viennarna.py`) are publicly archived at #link("https://github.com/Transcendenceia/obelisk-hunt")[`https://github.com/Transcendenceia/obelisk-hunt`] and permanently preserved on Zenodo (DOI: #link("https://doi.org/10.5281/zenodo.24951225")[`10.5281/zenodo.24951225`]). #strong[Competing interests:] The author declares no competing financial interests. #strong[AI-assisted tooling disclosure:] Large-language-model-assisted software engineering and data-audit tooling (Angie / OpenClaw) was used under human supervision to implement the Rust scanner, automate statistical reproducibility checks, and draft manuscript text; all numerical claims, alignments, thermodynamic calculations, and citations were independently verified against raw public archives and deterministic offline scripts.
 
 = References
 

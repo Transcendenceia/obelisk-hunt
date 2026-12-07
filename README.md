@@ -1,5 +1,6 @@
 # obelisk-hunt
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24951225.svg)](https://doi.org/10.5281/zenodo.24951225)
 [![CI](https://github.com/Transcendenceia/obelisk-hunt/actions/workflows/ci.yml/badge.svg)](https://github.com/Transcendenceia/obelisk-hunt/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/Transcendenceia/obelisk-hunt)](https://github.com/Transcendenceia/obelisk-hunt/releases/latest)
 [![License: MIT / CC-BY-4.0](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--4.0-blue.svg)](LICENSE)
@@ -7,7 +8,8 @@
 **Discovery, forensic audit, and decontamination reference for `Clonal_eCLIP_Obelisk_1003nt` — a clonal, circular viroid-like RNA (Obelisk) embedded in commercial nitrocellulose membranes alongside *Acinetobacter johnsonii*.**
 
 **Author:** Jhon Marlon Basayo Del Castillo (Independent Researcher, Trascendent, Vila-real, Spain · `marlon@trascendent.es`) · analysis assisted by an AI agent (Angie / OpenClaw)  
-**Preprint PDF:** [`manuscript/obelisk_nitrocellulose_preprint.pdf`](manuscript/obelisk_nitrocellulose_preprint.pdf) (8 pages, vector figures; also attached to Release `v1.0.0`)  
+**Preprint PDF:** [`manuscript/obelisk_nitrocellulose_preprint.pdf`](manuscript/obelisk_nitrocellulose_preprint.pdf) (8 pages, vector figures; also attached to Release `v1.0.1`)  
+**Zenodo DOI:** [`10.5281/zenodo.24951225`](https://doi.org/10.5281/zenodo.24951225) (all versions; `v1.0.1`: [`10.5281/zenodo.24951226`](https://doi.org/10.5281/zenodo.24951226))  
 **Date:** 2026-12-07
 
 ## Overview
@@ -88,4 +90,4 @@ Download the Stanford *Cell* 2024 stringent catalog (`Supplementary_table_1_stri
 
 - **Code (`src/`, `scripts/`):** MIT License (see [`LICENSE`](LICENSE)).
 - **Manuscript, figures, and decontamination FASTA/primers (`manuscript/`, `decontamination/`, `data/`):** CC-BY-4.0.
-- **Citation metadata:** See [`CITATION.cff`](CITATION.cff).
+- **Citation metadata:** See [`CITATION.cff`](CITATION.cff) or cite via Zenodo DOI [`10.5281/zenodo.24951225`](https://doi.org/10.5281/zenodo.24951225).
