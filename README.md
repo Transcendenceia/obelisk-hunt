@@ -1,5 +1,9 @@
 # obelisk-hunt
 
+[![CI](https://github.com/Transcendenceia/obelisk-hunt/actions/workflows/ci.yml/badge.svg)](https://github.com/Transcendenceia/obelisk-hunt/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Transcendenceia/obelisk-hunt)](https://github.com/Transcendenceia/obelisk-hunt/releases/latest)
+[![License: MIT / CC-BY-4.0](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--4.0-blue.svg)](LICENSE)
+
 **Discovery, forensic audit, and decontamination reference for `Clonal_eCLIP_Obelisk_1003nt` — a clonal, circular viroid-like RNA (Obelisk) embedded in commercial nitrocellulose membranes alongside *Acinetobacter johnsonii*.**
 
 **Author:** Jhon Marlon Basayo Del Castillo (Independent Researcher, Trascendent, Vila-real, Spain · `marlon@trascendent.es`) · analysis assisted by an AI agent (Angie / OpenClaw)  
@@ -27,7 +31,7 @@ Append [`decontamination/Clonal_eCLIP_Obelisk_1003nt_decontam_filter.fa`](decont
 cat CP010350.1.fa decontamination/Clonal_eCLIP_Obelisk_1003nt_decontam_filter.fa > eclip_nitrocellulose_decontam.fa
 ```
 
-Why `1,153 nt` instead of `1,003 nt`? The filter sequence appends the first `150 nt` of the circular genome to the 3' end so standard linear short-read aligners capture reads spanning the circular wrap-around junction without loss. The exact `1,003-nt` unit-length circular genome is provided in [`decontamination/Clonal_eCLIP_Obelisk_1003nt.fa`](decontamination/Clonal_eCLIP_Obelisk_1003nt.fa).
+Why `1,153 nt` instead of `1,003 nt`? The filter sequence appends the first `150 nt` of the circular genome to the 3' end so standard linear short-read aligners capture reads spanning the circular wrap-around junction without loss. The exact `1,003-nt` unit-length circular genome is provided in [`decontamination/Clonal_eCLIP_Obelisk_1003nt.fa`](decontamination/Clonal_eCLIP_Obelisk_1003nt.fa). See [`decontamination/USAGE.md`](decontamination/USAGE.md) for copy-paste **STAR (`YeoLab/eCLIP`)**, **Bowtie2**, **minimap2**, and **`nf-core/clipseq`** integration commands.
 
 ## Wet-Lab Validation Primers (1-Day Blank-Membrane Assay)
 
@@ -56,7 +60,8 @@ cargo clippy --all-targets --all-features -- -D warnings
 cargo test
 cargo build --release
 
-# 2. Deterministically reproduce all statistics and tables offline
+# 2. Deterministically verify decontamination FASTAs/primers and reproduce all statistics offline
+python3 scripts/verify_decontam_kit.py
 python3 scripts/reproduce_all_stats.py
 
 # 3. Reproduce exact circular RNA folding and publication figures (requires uv)

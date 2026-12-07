@@ -14,5 +14,8 @@ data/pilot_results.jsonl
 data/stringent_centroids.fa
 data/clinical_meta/PRJNA63443.tsv
 data/clinical_meta/*.csv
-# Local private correspondence drafts (never publish to GitHub)
+# Local private correspondence drafts & operational submission scripts (never publish to GitHub)
 manuscript/outreach_drafts.md
+manuscript/BIORXIV_ZENODO_KIT.md
+scripts/send_outreach.py
+.sent_obelisk_outreach.json

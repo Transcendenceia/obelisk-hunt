@@ -1,0 +1,59 @@
+{
+  "title": "A clonal circular viroid-like RNA (Obelisk) co-contaminates commercial nitrocellulose membranes alongside Acinetobacter johnsonii and evades standard CLIP/eCLIP decontamination filters",
+  "upload_type": "software",
+  "description": "Discovery, forensic audit, preprint PDF, Rust assembly-graph scanner (obelisk-hunt), reproducible statistical scripts, drop-in 1,153-nt circular-junction-padded decontamination FASTA, and off-target-filtered RT-PCR primers for Clonal_eCLIP_Obelisk_1003nt (co-contaminating commercial nitrocellulose membranes alongside Acinetobacter johnsonii XBB1 in CLIP/eCLIP/seCLIP workflows) and Obelisk_Aindicus_1017nt.",
+  "creators": [
+    {
+      "name": "Basayo Del Castillo, Jhon Marlon",
+      "affiliation": "Independent Researcher, Trascendent, Vila-real, Spain"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "Obelisks",
+    "viroid-like RNA",
+    "circular RNA",
+    "eCLIP",
+    "seCLIP",
+    "CLIP-seq",
+    "nitrocellulose membrane contamination",
+    "Acinetobacter johnsonii",
+    "RNA decontamination",
+    "bioinformatics",
+    "Rust"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5991800/",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13171450/",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11949080/",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA63443",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1466807",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1095642",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Code (src/, scripts/) is licensed under MIT; manuscript, figures, decontamination FASTAs, primer tables, and tabular audit outputs are licensed under CC-BY-4.0. Computational analysis and manuscript drafting were assisted by an AI agent (Angie / OpenClaw)."
+}
