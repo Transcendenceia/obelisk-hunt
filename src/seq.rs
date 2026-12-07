@@ -3,6 +3,9 @@
 
 use std::collections::HashSet;
 
+/// Length of canonical DNA k-mers indexed by `obelisk-hunt`.
+pub const DNA_KMER_LEN: usize = 21;
+
 /// Encodes a DNA base into 2 bits (`A=0, C=1, G=2, T=3`).
 #[inline]
 #[must_use]
@@ -35,11 +38,12 @@ pub fn revcomp(seq: &[u8]) -> Vec<u8> {
     seq.iter().rev().map(|&b| complement(b)).collect()
 }
 
-/// Iterates canonical 21-mers (`min(fwd, rc)`) in a DNA sequence with the given stride.
+/// Iterates canonical 21-mers (`min(fwd, rc)`) in a linear DNA sequence with the given stride.
+///
+/// Does nothing when `seq.len() < 21` or `stride == 0`.
 pub fn for_each_canonical_21mer(seq: &[u8], stride: usize, mut f: impl FnMut(u64)) {
-    const K: usize = 21;
-    const MASK: u64 = (1u64 << (2 * K)) - 1;
-    if seq.len() < K {
+    const MASK: u64 = (1u64 << (2 * DNA_KMER_LEN)) - 1;
+    if seq.len() < DNA_KMER_LEN || stride == 0 {
         return;
     }
     let mut fwd = 0u64;
@@ -50,9 +54,9 @@ pub fn for_each_canonical_21mer(seq: &[u8], stride: usize, mut f: impl FnMut(u64
         if let Some(code) = encode_base(b) {
             fwd = ((fwd << 2) | code) & MASK;
             let comp_code = 3 - code;
-            rc = (rc >> 2) | (comp_code << (2 * (K - 1)));
+            rc = (rc >> 2) | (comp_code << (2 * (DNA_KMER_LEN - 1)));
             valid += 1;
-            if valid >= K {
+            if valid >= DNA_KMER_LEN {
                 if emit_idx % stride == 0 {
                     f(fwd.min(rc));
                 }
@@ -64,6 +68,17 @@ pub fn for_each_canonical_21mer(seq: &[u8], stride: usize, mut f: impl FnMut(u64
             rc = 0;
         }
     }
+}
+
+/// Iterates canonical 21-mers across a circular DNA sequence, including the wrap-around junction.
+pub fn for_each_circular_canonical_21mer(seq: &[u8], stride: usize, f: impl FnMut(u64)) {
+    if seq.len() < DNA_KMER_LEN || stride == 0 {
+        return;
+    }
+    let mut wrapped = Vec::with_capacity(seq.len() + DNA_KMER_LEN - 1);
+    wrapped.extend_from_slice(seq);
+    wrapped.extend_from_slice(&seq[..DNA_KMER_LEN - 1]);
+    for_each_canonical_21mer(&wrapped, stride, f);
 }
 
 /// Encodes an amino-acid 8-mer into a packed `u64` (5 bits per residue, 40 bits total).
@@ -105,7 +120,7 @@ pub fn encode_aa_8mer(aa: &[u8]) -> Option<u64> {
 /// Translates a codon (3 ASCII bytes) under standard/bacterial table 11.
 #[inline]
 #[must_use]
-pub fn translate_codon(c: &[u8]) -> u8 {
+pub fn translate_codon(c: [u8; 3]) -> u8 {
     const TABLE: &[u8; 64] = b"KNKNTTTTRSRSIIMIQHQHPPPPRRRRLLLLEDEDAAAAGGGGVVVV*Y*YSSSS*CWCLFLF";
     let idx = match (encode_base(c[0]), encode_base(c[1]), encode_base(c[2])) {
         (Some(a), Some(b), Some(d)) => ((a << 4) | (b << 2) | d) as usize,
@@ -114,8 +129,11 @@ pub fn translate_codon(c: &[u8]) -> u8 {
     TABLE[idx]
 }
 
-/// Finds the longest open reading frame (aa) across all 6 frames on a circular DNA sequence,
-/// returning `(longest_orf_aa_len, best_orf_seq, total_aa8_hits)` against known Oblin 8-mers.
+/// Evaluates all bacterial-start (`ATG`/`GTG`/`TTG`) ORFs on both strands of a circular sequence.
+///
+/// Fully invariant to arbitrary circular rotations and strand orientation by evaluating every
+/// in-frame start codon (with forced initiator `M`) in O(n) via prefix sums of `oblin_aa8` hits.
+/// Returns `(best_orf_aa_len, best_orf_seq, oblin_aa8_hits)`.
 #[must_use]
 pub fn scan_circular_orfs(seq: &[u8], oblin_aa8: &HashSet<u64>) -> (usize, String, usize) {
     let n = seq.len();
@@ -130,50 +148,117 @@ pub fn scan_circular_orfs(seq: &[u8], oblin_aa8: &HashSet<u64>) -> (usize, Strin
     doubled_rc.extend_from_slice(&rc);
     doubled_rc.extend_from_slice(&rc);
 
-    let mut best_len = 0usize;
-    let mut best_orf = String::new();
-    let mut best_hits = 0usize;
-
+    let max_codons = n / 3;
+    let mut best = (0usize, 0usize, String::new()); // (hits, len, seq)
     for strand in [&doubled_fwd, &doubled_rc] {
-        for frame in 0..3 {
-            let mut pos = frame;
-            let mut in_orf = false;
-            let mut start_nt = 0usize;
-            let mut aa = Vec::with_capacity(n / 3 + 1);
-            while pos + 3 <= strand.len() {
-                let codon = &strand[pos..pos + 3];
-                let res = translate_codon(codon);
-                if !in_orf {
-                    if pos < n && is_bacterial_start(codon) {
-                        in_orf = true;
-                        start_nt = pos;
-                        aa.clear();
-                        aa.push(b'M');
-                    }
-                } else if res == b'*' || (pos - start_nt) >= n {
-                    let hits = count_aa8_hits(&aa, oblin_aa8);
-                    if hits > best_hits || (hits == best_hits && aa.len() > best_len) {
-                        best_hits = hits;
-                        best_len = aa.len();
-                        best_orf = String::from_utf8_lossy(&aa).into_owned();
-                    } else if aa.len() > best_len && best_hits == 0 {
-                        best_len = aa.len();
-                        best_orf = String::from_utf8_lossy(&aa).into_owned();
-                    }
-                    in_orf = false;
-                    aa.clear();
+        eval_strand_orfs(strand, n, max_codons, oblin_aa8, &mut best);
+    }
+    (best.1, best.2, best.0)
+}
+
+/// Evaluates all bacterial-start (`ATG`/`GTG`/`TTG`) ORFs on both strands of a linear contig
+/// without wrapping across contig endpoints.
+///
+/// Returns `(best_orf_aa_len, best_orf_seq, oblin_aa8_hits)`.
+#[must_use]
+pub fn scan_linear_orfs(seq: &[u8], oblin_aa8: &HashSet<u64>) -> (usize, String, usize) {
+    let n = seq.len();
+    if n < 90 {
+        return (0, String::new(), 0);
+    }
+    let rc = revcomp(seq);
+    let max_codons = n / 3;
+    let mut best = (0usize, 0usize, String::new());
+    for strand in [seq, rc.as_slice()] {
+        eval_strand_orfs(strand, n, max_codons, oblin_aa8, &mut best);
+    }
+    (best.1, best.2, best.0)
+}
+
+fn eval_strand_orfs(
+    strand: &[u8],
+    start_limit_nt: usize,
+    max_codons: usize,
+    oblin_aa8: &HashSet<u64>,
+    best: &mut (usize, usize, String),
+) {
+    for frame in 0..3 {
+        if strand.len() < frame + 3 {
+            continue;
+        }
+        let m = (strand.len() - frame) / 3;
+        let mut codons = Vec::with_capacity(m);
+        let mut starts = Vec::with_capacity(m);
+        for i in 0..m {
+            let pos = frame + 3 * i;
+            let c = [strand[pos], strand[pos + 1], strand[pos + 2]];
+            codons.push(translate_codon(c));
+            starts.push(pos < start_limit_nt && is_bacterial_start(c));
+        }
+
+        let mut next_stop = vec![m; m + 1];
+        for i in (0..m).rev() {
+            next_stop[i] = if codons[i] == b'*' {
+                i
+            } else {
+                next_stop[i + 1]
+            };
+        }
+
+        // Prefix sum of internal 8-mer hits using raw (non-initiator) residues.
+        let mut pref = vec![0usize; m + 1];
+        if !oblin_aa8.is_empty() && m >= 8 {
+            for i in 0..=m - 8 {
+                let hit = usize::from(
+                    encode_aa_8mer(&codons[i..i + 8]).is_some_and(|k| oblin_aa8.contains(&k)),
+                );
+                pref[i + 1] = pref[i] + hit;
+            }
+            for i in (m - 7)..m {
+                pref[i + 1] = pref[i];
+            }
+        }
+
+        for i in 0..m {
+            if !starts[i] {
+                continue;
+            }
+            let end = next_stop[i].min(i + max_codons);
+            let len = end - i;
+            if len == 0 {
+                continue;
+            }
+            let hits = if oblin_aa8.is_empty() || len < 8 {
+                0
+            } else {
+                let mut first = [0u8; 8];
+                first[0] = b'M';
+                first[1..8].copy_from_slice(&codons[i + 1..i + 8]);
+                let first_hit =
+                    usize::from(encode_aa_8mer(&first).is_some_and(|k| oblin_aa8.contains(&k)));
+                let internal_hits = if len >= 9 {
+                    pref[end - 7] - pref[i + 1]
                 } else {
-                    aa.push(res);
+                    0
+                };
+                first_hit + internal_hits
+            };
+
+            if hits > best.0 || (hits == best.0 && len >= best.1) {
+                let mut aa = Vec::with_capacity(len);
+                aa.push(b'M');
+                aa.extend_from_slice(&codons[i + 1..end]);
+                let cand = String::from_utf8_lossy(&aa).into_owned();
+                if hits > best.0 || len > best.1 || best.2.is_empty() || cand < best.2 {
+                    *best = (hits, len, cand);
                 }
-                pos += 3;
             }
         }
     }
-    (best_len, best_orf, best_hits)
 }
 
 #[inline]
-fn is_bacterial_start(codon: &[u8]) -> bool {
+fn is_bacterial_start(codon: [u8; 3]) -> bool {
     matches!(
         (
             codon[0].to_ascii_uppercase(),
@@ -182,16 +267,6 @@ fn is_bacterial_start(codon: &[u8]) -> bool {
         ),
         (b'A' | b'G' | b'T', b'T' | b'U', b'G')
     )
-}
-
-fn count_aa8_hits(aa: &[u8], oblin_aa8: &HashSet<u64>) -> usize {
-    if aa.len() < 8 || oblin_aa8.is_empty() {
-        return 0;
-    }
-    aa.windows(8)
-        .filter_map(encode_aa_8mer)
-        .filter(|k| oblin_aa8.contains(k))
-        .count()
 }
 
 /// Checks if two RNA/DNA bases can form a Watson-Crick or G-U wobble pair.
@@ -222,7 +297,7 @@ pub fn rod_pairing_score(seq: &[u8]) -> f32 {
     let half = n / 2;
     let mut best_score = 0i32;
 
-    // Coarse sweep every 16 nt, then refine ±16 nt around the best axis every 4 nt.
+    // Coarse sweep every 16 nt, then refine ±12 nt around the best axis every 4 nt.
     let mut best_axis = 0usize;
     let mut prev = vec![0i32; WIDTH];
     let mut curr = vec![0i32; WIDTH];
@@ -327,6 +402,82 @@ mod tests {
     fn revcomp_roundtrip() {
         let s = b"ACGTACGTNN";
         assert_eq!(revcomp(&revcomp(s)), s);
+    }
+
+    #[test]
+    fn zero_stride_kmer_is_noop() {
+        let mut count = 0usize;
+        for_each_canonical_21mer(b"ACGTACGTACGTACGTACGTACGT", 0, |_| count += 1);
+        assert_eq!(count, 0);
+    }
+
+    #[test]
+    fn scan_circular_orfs_is_rotation_and_strand_invariant() {
+        // Circle of length not divisible by 3 (100 % 3 == 1): upstream TTG before GTG canonical start.
+        // GTG encodes 'M' only when initiated directly at GTG, matching the indexed 8-mer `MIKFTKLP`.
+        let mut circle = String::new();
+        circle.push_str("TGA"); // upstream stop
+        circle.push_str("TTG"); // upstream alternate start (codon -4)
+        circle.push_str("GCTGCTGCT"); // 3 spacer codons (AAA)
+        circle.push_str("GTGATCAAATTCACTAAACTGCCA"); // GTG -> M I K F T K L P
+        for _ in 0..20 {
+            circle.push_str("GAA");
+        }
+        circle.push_str("TAA"); // stop
+        circle.push_str("CCCCAC"); // +1 mod 3 padding (total = 3+3+9+24+60+3+6 = 108 -> add 1 = 109)
+        circle.push('A');
+        assert_eq!(circle.len() % 3, 1);
+
+        let mut aa8 = HashSet::new();
+        aa8.insert(encode_aa_8mer(b"MIKFTKLP").expect("valid 8-mer"));
+        aa8.insert(encode_aa_8mer(b"IKFTKLPE").expect("valid 8-mer"));
+
+        let b = circle.as_bytes();
+        let baseline = scan_circular_orfs(b, &aa8);
+        assert_eq!(baseline.0, 28, "canonical GTG start gives 28 aa");
+        assert_eq!(
+            baseline.2, 2,
+            "must match initiator M 8-mer + internal 8-mer"
+        );
+        assert!(baseline.1.starts_with("MIKFTKLP"));
+
+        for rot in [1, 2, 3, 5, 10, 14, 15, 20, 55, 107, 108] {
+            let mut r = Vec::with_capacity(b.len());
+            r.extend_from_slice(&b[rot..]);
+            r.extend_from_slice(&b[..rot]);
+            assert_eq!(
+                scan_circular_orfs(&r, &aa8),
+                baseline,
+                "rotation {rot} diverged"
+            );
+            assert_eq!(
+                scan_circular_orfs(&revcomp(&r), &aa8),
+                baseline,
+                "revcomp rotation {rot} diverged"
+            );
+        }
+    }
+
+    #[test]
+    fn scan_linear_orfs_does_not_wrap_across_ends() {
+        // Put ATG near the 3' end (11 codons) and TAA near the 5' end (20 codons) separated by
+        // all-6-frame stop barriers (`TAATAGTGA` + revcomp `TCACTATTA`) so only a circular scan
+        // joins the 3' and 5' fragments across the wrap boundary.
+        let mut seq = String::new();
+        for _ in 0..20 {
+            seq.push_str("GCC"); // revcomp GGC (no stops/starts on frame 0)
+        }
+        seq.push_str("TAACTAACTAATTATTATTA"); // stops across all 3 fwd & 3 rev frames
+        seq.push('C'); // pad length to multiple of 3 (60 + 20 + 1 = 81)
+        seq.push_str("ATG");
+        for _ in 0..10 {
+            seq.push_str("GCC");
+        }
+        let empty = HashSet::new();
+        let (circ_len, _, _) = scan_circular_orfs(seq.as_bytes(), &empty);
+        let (lin_len, _, _) = scan_linear_orfs(seq.as_bytes(), &empty);
+        assert_eq!(circ_len, 31, "circular scan wraps 11 + 20 codons");
+        assert!(lin_len <= 11, "linear scan must not wrap: got {lin_len}");
     }
 
     #[test]

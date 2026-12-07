@@ -8,7 +8,7 @@
       "affiliation": "Independent Researcher, Trascendent, Vila-real, Spain"
     }
   ],
-  "license": "MIT",
+  "license": "other-open",
   "access_right": "open",
   "keywords": [
     "Obelisks",
@@ -55,5 +55,5 @@
       "resource_type": "dataset"
     }
   ],
-  "notes": "Code (src/, scripts/) is licensed under MIT; manuscript, figures, decontamination FASTAs, primer tables, and tabular audit outputs are licensed under CC-BY-4.0. Computational analysis and manuscript drafting were assisted by an AI agent (Angie / OpenClaw)."
+  "notes": "Dual-licensed repository: software code (src/, scripts/) is licensed under MIT (see LICENSE); manuscript, figures, decontamination FASTAs, primer tables, and tabular audit outputs (manuscript/, decontamination/, data/) are licensed under CC-BY-4.0 (see LICENSE-CC-BY-4.0). Computational analysis and manuscript drafting were assisted by an AI agent (Angie / OpenClaw)."
 }

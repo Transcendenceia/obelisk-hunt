@@ -80,6 +80,9 @@ impl RefIndex {
     /// Indexes additional circular Obelisk reference sequences from a FASTA file
     /// at full nucleotide resolution (stride 1, including circular wrap-around junction)
     /// and adds their longest circular ORF amino-acid 8-mers.
+    ///
+    /// Extra references take precedence over catalog entries on shared 21-mers so targeted
+    /// queries (e.g. `Clonal_eCLIP_Obelisk_1003nt.fa`) are accurately attributed in `best_known_ref`.
     pub fn add_fasta(&mut self, path: impl AsRef<Path>) -> Result<usize> {
         let path = path.as_ref();
         let file = File::open(path).with_context(|| format!("opening {}", path.display()))?;
@@ -99,7 +102,7 @@ impl RefIndex {
             circular.extend_from_slice(seq);
             circular.extend_from_slice(&seq[..20.min(seq.len())]);
             for_each_canonical_21mer(&circular, 1, |kmer| {
-                self.dna_kmers.entry(kmer).or_insert(ref_idx);
+                self.dna_kmers.insert(kmer, ref_idx);
             });
             let (_, best_orf, _) = scan_circular_orfs(seq, &empty_aa);
             if best_orf.len() >= 8 {
@@ -179,6 +182,25 @@ mod tests {
         assert!(
             !index.oblin_aa8.is_empty(),
             "circular ORF AA 8-mers should be populated"
+        );
+
+        // Verify extra FASTA overrides an already-indexed catalog k-mer.
+        let mut with_base = RefIndex {
+            dna_kmers: HashMap::from([(k, 0)]),
+            oblin_aa8: HashSet::new(),
+            names: vec!["Base_Catalog_Ref".to_owned()],
+        };
+        {
+            let mut f = File::create(&tmp_path).expect("create temp fasta");
+            writeln!(f, ">Targeted_Extra_Ref").expect("write hdr");
+            writeln!(f, "{seq}").expect("write seq");
+        }
+        with_base.add_fasta(&tmp_path).expect("add_fasta succeeds");
+        let _ = std::fs::remove_file(&tmp_path);
+        assert_eq!(
+            with_base.dna_kmers.get(&k),
+            Some(&1),
+            "extra FASTA must take precedence over catalog reference on shared 21-mers"
         );
     }
 }

@@ -1,7 +1,7 @@
-pair_id	assay_purpose	primer_name	orientation	seq_5to3	length_nt	gc_pct	tm_c	start_1based	end_1based	amplicon_bp
-ObNC_q	Diagnostic qRT-PCR (Oblin-1 Domain A)	ObNC_qF	forward	ACAAGGGCAACCTGAGAATTTCGAGC	26	50.0	59.7	476	501	165
-ObNC_q	Diagnostic qRT-PCR (Oblin-1 Domain A)	ObNC_qR	reverse	TGGCCAAACCGTTACATCGGGAG	23	56.5	59.2	618	640	165
-ObNC_circ	Divergent circular-junction RT-PCR (spans nt 1003->1 / GTG)	ObNC_circF	forward	TCCGTTTTGGCGATTTTGCATCTAAC	26	42.3	57.3	814	839	348
-ObNC_circ	Divergent circular-junction RT-PCR (spans nt 1003->1 / GTG)	ObNC_circR	reverse	TCTTGGGAATTGTCTTTGGTGACCTG	26	46.2	57.3	133	158	348
-ObNC_full	Back-to-back divergent near-full-circle RT-PCR (Sanger validation)	ObNC_fullF	forward	AATGCAAAGCGGTAAGGCAAACTGG	25	48.0	59.0	534	558	981
-ObNC_full	Back-to-back divergent near-full-circle RT-PCR (Sanger validation)	ObNC_fullR	reverse	AACCGTCGAAGCTCGAAATTCTCAGG	26	50.0	59.4	486	511	981
+pair_id	assay_purpose	primer_name	orientation	seq_5to3	length_nt	gc_pct	tm_c	tm_conditions	start_1based	end_1based	amplicon_bp
+ObNC_q	Diagnostic qRT-PCR (Oblin-1 Domain A)	ObNC_qF	forward	ACAAGGGCAACCTGAGAATTTCGAGC	26	50.0	59.7	SantaLucia1998_50mMNa_50nM	476	501	165
+ObNC_q	Diagnostic qRT-PCR (Oblin-1 Domain A)	ObNC_qR	reverse	TGGCCAAACCGTTACATCGGGAG	23	56.5	59.2	SantaLucia1998_50mMNa_50nM	618	640	165
+ObNC_circ	Divergent circular-junction RT-PCR (pan-clonal; spans nt 1003->1 / GTG, avoids nt 822 poly-T indel)	ObNC_circF	forward	GAACTCCGGTTCTCACTGTACAACG	25	52.0	57.6	SantaLucia1998_50mMNa_50nM	862	886	300
+ObNC_circ	Divergent circular-junction RT-PCR (pan-clonal; spans nt 1003->1 / GTG, avoids nt 822 poly-T indel)	ObNC_circR	reverse	TCTTGGGAATTGTCTTTGGTGACCTG	26	46.2	57.3	SantaLucia1998_50mMNa_50nM	133	158	300
+ObNC_full	Back-to-back divergent near-full-circle RT-PCR (Sanger validation)	ObNC_fullF	forward	AATGCAAAGCGGTAAGGCAAACTGG	25	48.0	59.0	SantaLucia1998_50mMNa_50nM	534	558	981
+ObNC_full	Back-to-back divergent near-full-circle RT-PCR (Sanger validation)	ObNC_fullR	reverse	AACCGTCGAAGCTCGAAATTCTCAGG	26	50.0	59.4	SantaLucia1998_50mMNa_50nM	486	511	981

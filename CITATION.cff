@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use the obelisk-hunt scanner, decontamination FASTA filter, RT-PCR primers, or audit datasets, please cite this work."
 type: software
 title: "obelisk-hunt: Discovery, forensic audit, and decontamination reference for Clonal_eCLIP_Obelisk_1003nt"
-version: "1.0.1"
+version: "1.1.0"
 date-released: "2026-12-07"
 doi: "10.5281/zenodo.24951225"
 identifiers:
@@ -12,7 +12,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24951226"
     description: "Zenodo Version DOI for v1.0.1"
-license: MIT
+license:
+  - MIT
+  - CC-BY-4.0
 repository-code: "https://github.com/Transcendenceia/obelisk-hunt"
 authors:
   - family-names: "Basayo Del Castillo"
@@ -40,5 +42,6 @@ preferred-citation:
       email: "marlon@trascendent.es"
   year: 2026
   month: 12
+  license: CC-BY-4.0
   doi: "10.5281/zenodo.24951225"
   url: "https://github.com/Transcendenceia/obelisk-hunt"

@@ -31,8 +31,11 @@ jobs:
       - name: Run Rust unit tests
         run: cargo test
 
-      - name: Verify decontamination FASTAs and RT-PCR primers
+      - name: Build release binary
+        run: cargo build --release
+
+      - name: Verify decontamination FASTAs, primer Tm, and circular equivalence
         run: python3 scripts/verify_decontam_kit.py
 
-      - name: Reproduce all manuscript statistics offline
+      - name: Reproduce all manuscript statistics from tracked manifests offline
         run: python3 scripts/reproduce_all_stats.py

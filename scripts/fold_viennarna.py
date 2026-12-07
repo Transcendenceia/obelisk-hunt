@@ -2,7 +2,7 @@
 """Reproducible circular RNA secondary structure and dinucleotide-shuffle Z-score analysis.
 
 Run via:
-    uv run --with viennarna python3 scripts/fold_viennarna.py
+    uv run --with viennarna==2.8.0 python3 scripts/fold_viennarna.py
 """
 
 from __future__ import annotations
@@ -31,7 +31,9 @@ def read_fasta(path: Path) -> dict[str, str]:
             if line.startswith(">"):
                 if name is not None:
                     seqs[name] = "".join(buf).upper().replace("T", "U")
-                name = line[1:].split()[0]
+                # Preserve full whitespace-collapsed header tokens when tab-delimited (e.g. alpha_sanguinis.fa)
+                parts = line[1:].split()
+                name = "_".join(parts[:3]) if len(parts) >= 3 and parts[2] == "full_nt" else parts[0]
                 buf = []
             else:
                 buf.append(line)
@@ -107,6 +109,13 @@ def fold_circ_mfe(seq: str) -> float:
 
 
 def topology(ss: str) -> tuple[int, int, int]:
+    """Counts circular hairpins and multiloops, accounting for the exterior loop on a closed circle.
+
+    On a circular RNA, the dot-bracket exterior loop closes around `n -> 1`:
+    - `ext_branches == 1`: exterior loop is a terminal hairpin.
+    - `ext_branches == 2`: exterior loop is an internal/bulge loop (unbranched stem junction).
+    - `ext_branches >= 3`: exterior loop is a multiloop.
+    """
     n_hairpins = 0
     n_multiloops = 0
     child_count = [0]
@@ -120,7 +129,12 @@ def topology(ss: str) -> tuple[int, int, int]:
                 n_hairpins += 1
             elif ch >= 2:
                 n_multiloops += 1
-    return n_hairpins, n_multiloops, child_count[0]
+    ext_ch = child_count[0]
+    if ext_ch == 1:
+        n_hairpins += 1
+    elif ext_ch >= 3:
+        n_multiloops += 1
+    return n_hairpins, n_multiloops, ext_ch
 
 
 def main() -> None:
@@ -134,7 +148,8 @@ def main() -> None:
     if alpha_fa.exists():
         for k, v in read_fasta(alpha_fa).items():
             if "full_nt" in k:
-                seqs[k] = v
+                clean = "Obelisk_alpha_1167nt" if "alpha" in k else ("Obelisk_Ssanguinis_1137nt" if "Ssanguinis" in k else k)
+                seqs[clean] = v
 
     rng = random.Random(42)
     n_shuf = 100

@@ -1,20 +1,26 @@
 //! Streaming parser and assembly-graph circular-RNA hunter for Logan `.contigs.fa.zst` files.
 
+use std::cmp::Reverse;
 use std::collections::{HashMap, HashSet};
 use std::io::{BufRead, BufReader, Read};
 
-use anyhow::Result;
+use anyhow::{Result, bail};
 use serde::Serialize;
 
 use crate::refs::RefIndex;
 use crate::seq::{
-    complexity_6mer_ratio, for_each_canonical_21mer, revcomp, rod_pairing_score, scan_circular_orfs,
+    complexity_6mer_ratio, for_each_canonical_21mer, for_each_circular_canonical_21mer, revcomp,
+    rod_pairing_score, scan_circular_orfs, scan_linear_orfs,
 };
 
 /// Logan's Minia/BCALM2 assembly k-mer size (`k = 31` -> `30` nt overlap between linked contigs).
 const LOGAN_OVERLAP: usize = 30;
 const MIN_OBELISK_LEN: usize = 550;
 const MAX_OBELISK_LEN: usize = 2400;
+/// Safety ceiling on decompressed bytes per `.contigs.fa.zst` stream (1 GiB) to block zip-bombs.
+const MAX_DECOMPRESSED_BYTES: usize = 1024 * 1024 * 1024;
+/// Safety ceiling on retained graph nodes per run.
+const MAX_KEPT_NODES: usize = 500_000;
 
 /// Orientation of a contig in the bidirected assembly graph.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
@@ -92,9 +98,8 @@ fn parse_header(line: &str) -> Option<(u32, f32, Vec<Link>)> {
                 Some("-") => Strand::Minus,
                 _ => continue,
             };
-            let to_id: u32 = match lparts.next().and_then(|x| x.parse().ok()) {
-                Some(v) => v,
-                None => continue,
+            let Some(to_id) = lparts.next().and_then(|x| x.parse::<u32>().ok()) else {
+                continue;
             };
             let s2 = match lparts.next() {
                 Some("+") => Strand::Plus,
@@ -111,6 +116,13 @@ fn parse_header(line: &str) -> Option<(u32, f32, Vec<Link>)> {
     Some((id, cov, links))
 }
 
+fn pick_best_ref(votes: &HashMap<u32, usize>, names: &[String]) -> Option<String> {
+    votes
+        .iter()
+        .max_by_key(|&(&ridx, &count)| (count, Reverse(ridx)))
+        .map(|(&ridx, _)| names[ridx as usize].clone())
+}
+
 /// Analyzes a decompressed Logan `.contigs.fa` stream and returns all Obelisk signals.
 pub fn analyze_logan_stream<R: Read>(
     reader: R,
@@ -121,16 +133,17 @@ pub fn analyze_logan_stream<R: Read>(
     compressed_bytes: usize,
     refs: &RefIndex,
 ) -> Result<RunReport> {
-    let buf = BufReader::with_capacity(256 * 1024, reader);
+    let mut buf = BufReader::with_capacity(256 * 1024, reader);
 
     let mut total_contigs = 0usize;
     let mut total_bp = 0usize;
+    let mut decompressed_bytes = 0usize;
     let mut known_kmer_hits_total = 0usize;
     let mut known_kmer_contigs = 0usize;
     let mut known_kmer_max_cov = 0.0f32;
     let mut ref_vote_counts: HashMap<u32, usize> = HashMap::new();
 
-    // Keep graph nodes with cov >= 3.0 or len >= 300 for cycle walking & ORF scans.
+    // Retain graph nodes <= 3000 nt with cov >= 3.0, len >= 300, or >= 2 known k-mer hits.
     let mut nodes: HashMap<u32, Contig> = HashMap::new();
     let mut cur_meta: Option<(u32, f32, Vec<Link>)> = None;
     let mut cur_seq: Vec<u8> = Vec::with_capacity(2048);
@@ -158,11 +171,9 @@ pub fn analyze_logan_stream<R: Read>(
             }
         }
 
-        // Retain nodes useful for graph cycle reconstruction or long-contig scanning.
-        let keep = (cov >= 3.0 && seq.len() <= 3000)
-            || (seq.len() >= 300 && seq.len() <= 3000)
-            || local_hits >= 2;
-        if keep {
+        // Retain nodes useful for graph cycle reconstruction or long-contig scanning (capped).
+        let eligible = seq.len() <= 3000 && (cov >= 3.0 || seq.len() >= 300 || local_hits >= 2);
+        if eligible && (nodes.len() < MAX_KEPT_NODES || local_hits >= 2) {
             nodes.insert(
                 id,
                 Contig {
@@ -175,33 +186,45 @@ pub fn analyze_logan_stream<R: Read>(
         }
     };
 
-    for line_res in buf.lines() {
-        let line = line_res?;
-        if line.starts_with('>') {
+    let mut line = String::new();
+    loop {
+        line.clear();
+        let n_read = buf.read_line(&mut line)?;
+        if n_read == 0 {
+            break;
+        }
+        decompressed_bytes = decompressed_bytes.saturating_add(n_read);
+        if decompressed_bytes > MAX_DECOMPRESSED_BYTES {
+            bail!("decompressed stream exceeds {MAX_DECOMPRESSED_BYTES} byte safety limit");
+        }
+        let trimmed = line.trim_end_matches(['\r', '\n']);
+        if trimmed.starts_with('>') {
             if let Some(meta) = cur_meta.take() {
                 let seq = std::mem::take(&mut cur_seq);
                 flush_contig(meta, seq);
             }
-            cur_meta = parse_header(&line);
+            cur_meta = parse_header(trimmed);
             cur_seq.clear();
         } else {
-            cur_seq.extend_from_slice(line.trim().as_bytes());
+            cur_seq.extend_from_slice(trimmed.trim().as_bytes());
         }
     }
     if let Some(meta) = cur_meta.take() {
         flush_contig(meta, cur_seq);
     }
 
-    let best_known_ref = ref_vote_counts
-        .into_iter()
-        .max_by_key(|&(_, count)| count)
-        .map(|(ridx, _)| refs.names[ridx as usize].clone());
+    let best_known_ref = pick_best_ref(&ref_vote_counts, &refs.names);
 
     let mut candidates = Vec::new();
     let mut seen_signatures: HashSet<(usize, u64)> = HashSet::new();
 
+    // Iterate node IDs in deterministic ascending order so signature deduplication is reproducible.
+    let mut node_ids: Vec<u32> = nodes.keys().copied().collect();
+    node_ids.sort_unstable();
+
     // 2. Direct self-loops & linear Oblin-bearing contigs.
-    for node in nodes.values() {
+    for nid in node_ids {
+        let node = &nodes[&nid];
         let len = node.seq.len();
         let is_self_loop = node
             .links
@@ -210,7 +233,7 @@ pub fn analyze_logan_stream<R: Read>(
 
         if is_self_loop && (MIN_OBELISK_LEN..=MAX_OBELISK_LEN).contains(&len) {
             let circle_seq = trim_self_overlap(&node.seq);
-            if let Some(hit) = evaluate_sequence(
+            if let Some(hit) = evaluate_circular_sequence(
                 "self_loop",
                 &circle_seq,
                 node.cov,
@@ -221,13 +244,13 @@ pub fn analyze_logan_stream<R: Read>(
                 candidates.push(hit);
             }
         } else if (450..=MAX_OBELISK_LEN).contains(&len) && node.cov >= 2.0 {
-            // Check linear contigs for Oblin protein homology or strong known-Obelisk DNA match.
-            let (dna_hits, best_ref) = score_known_dna(&node.seq, refs);
-            let (orf_len, best_orf, aa_hits) = scan_circular_orfs(&node.seq, &refs.oblin_aa8);
+            // Check linear contigs without circular wrap-around to avoid synthetic junction ORFs.
+            let (dna_hits, best_ref) = score_known_dna_linear(&node.seq, refs);
+            let (orf_len, best_orf, aa_hits) = scan_linear_orfs(&node.seq, &refs.oblin_aa8);
             if dna_hits >= 5 || (aa_hits >= 4 && orf_len >= 80) {
                 let comp = complexity_6mer_ratio(&node.seq);
                 let rod = rod_pairing_score(&node.seq);
-                let sig = seq_sig(&node.seq);
+                let sig = seq_sig_linear(&node.seq);
                 if seen_signatures.insert(sig) {
                     candidates.push(CandidateHit {
                         kind: "linear_homolog".to_owned(),
@@ -250,15 +273,15 @@ pub fn analyze_logan_stream<R: Read>(
         }
     }
 
-    // 3. Dominant-coverage cycle walker (reconstructs Obelisks fragmented by SNP/error bubbles!).
-    // Sort candidate seed nodes by descending coverage, cap seeds so huge runs stay fast.
+    // 3. Dominant-coverage cycle walker (reconstructs Obelisks fragmented by SNP/error bubbles).
+    // Sort candidate seed nodes deterministically by descending coverage, then ascending node id.
     let mut seeds: Vec<&Contig> = nodes
         .values()
         .filter(|n| {
             n.cov >= 10.0 && n.seq.len() >= 35 && n.seq.len() <= 1800 && !n.links.is_empty()
         })
         .collect();
-    seeds.sort_by(|a, b| b.cov.total_cmp(&a.cov));
+    seeds.sort_by(|a, b| b.cov.total_cmp(&a.cov).then_with(|| a.id.cmp(&b.id)));
     seeds.truncate(600);
 
     let mut visited_in_cycle: HashSet<u32> = HashSet::new();
@@ -266,31 +289,35 @@ pub fn analyze_logan_stream<R: Read>(
         if visited_in_cycle.contains(&seed.id) {
             continue;
         }
-        if let Some((cycle_seq, mean_cov, used_nodes)) = walk_dominant_cycle(seed, &nodes) {
-            if (MIN_OBELISK_LEN..=MAX_OBELISK_LEN).contains(&cycle_seq.len()) {
-                for &nid in &used_nodes {
-                    visited_in_cycle.insert(nid);
-                }
-                if let Some(hit) = evaluate_sequence(
-                    "graph_cycle",
-                    &cycle_seq,
-                    mean_cov,
-                    used_nodes.len(),
-                    refs,
-                    &mut seen_signatures,
-                ) {
-                    candidates.push(hit);
-                }
+        let walked = walk_dominant_cycle(seed, Strand::Plus, &nodes)
+            .or_else(|| walk_dominant_cycle(seed, Strand::Minus, &nodes));
+        if let Some((cycle_seq, mean_cov, used_nodes)) = walked
+            && (MIN_OBELISK_LEN..=MAX_OBELISK_LEN).contains(&cycle_seq.len())
+        {
+            for &nid in &used_nodes {
+                visited_in_cycle.insert(nid);
+            }
+            if let Some(hit) = evaluate_circular_sequence(
+                "graph_cycle",
+                &cycle_seq,
+                mean_cov,
+                used_nodes.len(),
+                refs,
+                &mut seen_signatures,
+            ) {
+                candidates.push(hit);
             }
         }
     }
 
-    // Rank best candidates first.
+    // Rank best candidates deterministically.
     candidates.sort_by(|a, b| {
         (b.oblin_aa8_hits + b.known_dna_kmer_hits)
             .cmp(&(a.oblin_aa8_hits + a.known_dna_kmer_hits))
             .then_with(|| b.rod_score.total_cmp(&a.rod_score))
             .then_with(|| b.mean_cov.total_cmp(&a.mean_cov))
+            .then_with(|| a.length.cmp(&b.length))
+            .then_with(|| a.seq_head.cmp(&b.seq_head))
     });
 
     Ok(RunReport {
@@ -311,7 +338,7 @@ pub fn analyze_logan_stream<R: Read>(
 }
 
 fn trim_self_overlap(seq: &[u8]) -> Vec<u8> {
-    // Logan self-loop contigs usually carry a k-1 (30 nt) terminal repeat.
+    // Logan self-loop contigs carry a k-1 (30 nt) terminal repeat.
     if seq.len() > LOGAN_OVERLAP * 2 && seq[..LOGAN_OVERLAP] == seq[seq.len() - LOGAN_OVERLAP..] {
         return seq[..seq.len() - LOGAN_OVERLAP].to_vec();
     }
@@ -320,35 +347,31 @@ fn trim_self_overlap(seq: &[u8]) -> Vec<u8> {
 
 fn walk_dominant_cycle(
     seed: &Contig,
+    initial_strand: Strand,
     nodes: &HashMap<u32, Contig>,
 ) -> Option<(Vec<u8>, f32, Vec<u32>)> {
     let mut cur_id = seed.id;
-    let mut cur_strand = Strand::Plus;
+    let mut cur_strand = initial_strand;
     let mut path_ids: Vec<(u32, Strand)> = Vec::with_capacity(48);
     let mut visited_pos: HashMap<(u32, Strand), usize> = HashMap::new();
     let mut assembled_len = 0usize;
 
     for _step in 0..80 {
         if let Some(&start_idx) = visited_pos.get(&(cur_id, cur_strand)) {
-            // Closed a directed cycle from start_idx..path_ids.len()!
             let cycle = &path_ids[start_idx..];
             if cycle.len() < 2 {
                 return None;
             }
-            // Reject strand-palindromic hairpin cycles that traverse the same contig on both + and - strands.
+            // Reject strand-palindromic hairpin cycles traversing the same contig on both strands.
             let mut cycle_node_ids = HashSet::with_capacity(cycle.len());
             for &(nid, _) in cycle {
                 if !cycle_node_ids.insert(nid) {
                     return None;
                 }
             }
-            let mut seq = Vec::with_capacity(1600);
-            let mut cov_sum = 0.0f32;
-            let mut bp_sum = 0usize;
-            let mut used = Vec::with_capacity(cycle.len());
+            let mut oriented_seqs: Vec<(u32, f32, Vec<u8>)> = Vec::with_capacity(cycle.len());
             for &(nid, strand) in cycle {
                 let n = nodes.get(&nid)?;
-                used.push(nid);
                 let oriented = match strand {
                     Strand::Plus => n.seq.clone(),
                     Strand::Minus => revcomp(&n.seq),
@@ -356,9 +379,26 @@ fn walk_dominant_cycle(
                 if oriented.len() <= LOGAN_OVERLAP {
                     return None;
                 }
+                oriented_seqs.push((nid, n.cov, oriented));
+            }
+            // Verify exact LOGAN_OVERLAP (30 nt) suffix==prefix match around the closed cycle.
+            for idx in 0..oriented_seqs.len() {
+                let cur = &oriented_seqs[idx].2;
+                let nxt = &oriented_seqs[(idx + 1) % oriented_seqs.len()].2;
+                if cur[cur.len() - LOGAN_OVERLAP..] != nxt[..LOGAN_OVERLAP] {
+                    return None;
+                }
+            }
+
+            let mut seq = Vec::with_capacity(1600);
+            let mut cov_sum = 0.0f32;
+            let mut bp_sum = 0usize;
+            let mut used = Vec::with_capacity(oriented_seqs.len());
+            for (nid, cov, oriented) in &oriented_seqs {
+                used.push(*nid);
                 let piece = &oriented[..oriented.len() - LOGAN_OVERLAP];
                 seq.extend_from_slice(piece);
-                cov_sum += n.cov * (piece.len() as f32);
+                cov_sum += *cov * (piece.len() as f32);
                 bp_sum += piece.len();
             }
             if bp_sum == 0 {
@@ -380,13 +420,14 @@ fn walk_dominant_cycle(
         let mut best_next: Option<(u32, Strand, f32)> = None;
 
         for l in &node.links {
-            // Standard outgoing edge from (cur_id, cur_strand).
-            if l.from_strand == cur_strand {
-                if let Some(nb) = nodes.get(&l.to_id) {
-                    if nb.cov >= min_branch_cov && best_next.is_none_or(|(_, _, c)| nb.cov > c) {
-                        best_next = Some((l.to_id, l.to_strand, nb.cov));
-                    }
-                }
+            if l.from_strand == cur_strand
+                && let Some(nb) = nodes.get(&l.to_id)
+                && nb.cov >= min_branch_cov
+                && best_next.is_none_or(|(bid, _, bc)| {
+                    nb.cov > bc || (nb.cov.to_bits() == bc.to_bits() && l.to_id < bid)
+                })
+            {
+                best_next = Some((l.to_id, l.to_strand, nb.cov));
             }
         }
         let (next_id, next_strand, _) = best_next?;
@@ -396,7 +437,7 @@ fn walk_dominant_cycle(
     None
 }
 
-fn score_known_dna(seq: &[u8], refs: &RefIndex) -> (usize, Option<String>) {
+fn score_known_dna_linear(seq: &[u8], refs: &RefIndex) -> (usize, Option<String>) {
     let mut hits = 0usize;
     let mut votes: HashMap<u32, usize> = HashMap::new();
     for_each_canonical_21mer(seq, 1, |kmer| {
@@ -405,15 +446,22 @@ fn score_known_dna(seq: &[u8], refs: &RefIndex) -> (usize, Option<String>) {
             *votes.entry(ridx).or_insert(0) += 1;
         }
     });
-    let best = votes
-        .into_iter()
-        .max_by_key(|&(_, c)| c)
-        .map(|(ridx, _)| refs.names[ridx as usize].clone());
-    (hits, best)
+    (hits, pick_best_ref(&votes, &refs.names))
 }
 
-fn seq_sig(seq: &[u8]) -> (usize, u64) {
-    // Rotation/strand-invariant coarse signature: (len, min canonical 21-mer).
+fn score_known_dna_circular(seq: &[u8], refs: &RefIndex) -> (usize, Option<String>) {
+    let mut hits = 0usize;
+    let mut votes: HashMap<u32, usize> = HashMap::new();
+    for_each_circular_canonical_21mer(seq, 1, |kmer| {
+        if let Some(&ridx) = refs.dna_kmers.get(&kmer) {
+            hits += 1;
+            *votes.entry(ridx).or_insert(0) += 1;
+        }
+    });
+    (hits, pick_best_ref(&votes, &refs.names))
+}
+
+fn seq_sig_linear(seq: &[u8]) -> (usize, u64) {
     let mut min_k = u64::MAX;
     for_each_canonical_21mer(seq, 1, |k| {
         if k < min_k {
@@ -423,7 +471,18 @@ fn seq_sig(seq: &[u8]) -> (usize, u64) {
     (seq.len(), min_k)
 }
 
-fn evaluate_sequence(
+fn seq_sig_circular(seq: &[u8]) -> (usize, u64) {
+    // True rotation- and strand-invariant coarse signature: (len, min canonical circular 21-mer).
+    let mut min_k = u64::MAX;
+    for_each_circular_canonical_21mer(seq, 1, |k| {
+        if k < min_k {
+            min_k = k;
+        }
+    });
+    (seq.len(), min_k)
+}
+
+fn evaluate_circular_sequence(
     kind: &str,
     seq: &[u8],
     mean_cov: f32,
@@ -435,7 +494,7 @@ fn evaluate_sequence(
     if comp < 0.40 {
         return None;
     }
-    let (dna_hits, best_ref) = score_known_dna(seq, refs);
+    let (dna_hits, best_ref) = score_known_dna_circular(seq, refs);
     let (orf_len, best_orf, aa_hits) = scan_circular_orfs(seq, &refs.oblin_aa8);
     let rod = rod_pairing_score(seq);
 
@@ -448,7 +507,7 @@ fn evaluate_sequence(
     if !is_known_or_oblin && !is_denovo_obelisk {
         return None;
     }
-    if !seen.insert(seq_sig(seq)) {
+    if !seen.insert(seq_sig_circular(seq)) {
         return None;
     }
 
@@ -476,7 +535,6 @@ mod tests {
 
     #[test]
     fn analyze_logan_stream_reconstructs_self_loop_circle() {
-        // Build a synthetic 700-nt sequence with a 30-nt Logan terminal self-overlap (730 nt raw).
         let bases = *b"ACGT";
         let mut x = 987_654_321_u64;
         let mut circle = Vec::with_capacity(700);
@@ -488,7 +546,7 @@ mod tests {
         raw_contig.extend_from_slice(&circle[..LOGAN_OVERLAP]);
 
         let mut dna_kmers = HashMap::new();
-        for_each_canonical_21mer(&circle, 1, |k| {
+        for_each_circular_canonical_21mer(&circle, 1, |k| {
             dna_kmers.entry(k).or_insert(0);
         });
         let refs = RefIndex {
@@ -518,6 +576,24 @@ mod tests {
         let cand = &report.candidates[0];
         assert_eq!(cand.kind, "self_loop");
         assert_eq!(cand.length, 700, "30-nt overlap must be trimmed to 700 nt");
+        assert_eq!(cand.known_dna_kmer_hits, 700, "all circular 21-mers match");
         assert_eq!(cand.best_known_ref.as_deref(), Some("Synthetic_Obelisk"));
+    }
+
+    #[test]
+    fn circular_signature_is_rotation_invariant_across_junction() {
+        // Place the unique minimum canonical 21-mer (21x 'A') split across the circular wrap.
+        let mut circle = vec![b'A'; 10];
+        circle.extend_from_slice(b"CGTGCATGCATGCATGCATGCATGCATGCG");
+        circle.extend_from_slice(&[b'A'; 11]);
+        let sig0 = seq_sig_circular(&circle);
+        assert_eq!(sig0.1, 0, "junction 21x 'A' encodes to 0");
+        for rot in [1, 5, 10, 20, circle.len() - 1] {
+            let mut rotated = Vec::with_capacity(circle.len());
+            rotated.extend_from_slice(&circle[rot..]);
+            rotated.extend_from_slice(&circle[..rot]);
+            assert_eq!(seq_sig_circular(&rotated), sig0);
+            assert_eq!(seq_sig_circular(&revcomp(&rotated)), sig0);
+        }
     }
 }
