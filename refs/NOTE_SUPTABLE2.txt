@@ -1,0 +1,1 @@
+Purav Gupta (Univeristy of Toronto) noticed that the supplementary (the "RDVA dataset without the CircleFinder, or prodigal steps (subset at 700 nt ≤ length ≤ 1500 nt)) to Table S2 was difficult to find (maybe even absent from?) in the repo - so I've added it here for clarity - INZ 29th August 2025

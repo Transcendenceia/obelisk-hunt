@@ -1,0 +1,501 @@
+QueryID	SubjectID	RawScore	%coverage	PBSscore	BioSample	Title
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7550490	78.59	100.00	100.00	SAMN09691230	soil metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914231	78.59	100.00	100.00	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5369931	78.59	100.00	100.00	SAMN06711092	biofilm metagenome Raw sequence reads -Transcriptome-based analysis
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914241	77.82	99.05	99.01	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914233	77.68	99.05	98.84	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914239	77.68	99.05	98.84	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914240	76.90	98.10	97.85	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914242	76.69	98.10	97.58	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR16068812	76.68	98.10	97.57	SAMN21619184	Complete genomes of 55 strains of the Rosoeobacter clade isolated from coastal biofilms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR16759750	76.68	98.10	97.57	SAMN22826280	Complete genomes of 55 strains of the Rosoeobacter clade isolated from coastal biofilms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088989	75.61	97.14	96.21	SAMEA104205866	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7550489	75.61	97.14	96.21	SAMN09685464	soil metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR1027973	75.61	97.14	96.21	SAMN02393383	UluPandan WasteWater Sludge Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR1027976	75.61	97.14	96.21	SAMN02393386	UluPandan WasteWater Sludge Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482249	75.61	97.14	96.21	SAMN13254262	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10852001	75.61	97.14	96.21	SAMN13753691	Application of acidic conditions and inert-gas sparging to achieve high-efficiency N2O recovery during nitrite denitrificaion
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10852002	75.61	97.14	96.21	SAMN13753690	Application of acidic conditions and inert-gas sparging to achieve high-efficiency N2O recovery during nitrite denitrificaion
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6928338	75.61	97.14	96.21	SAMN08848259	Sludge metagenome raw sequence data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6928340	75.61	97.14	96.21	SAMN08848259	Sludge metagenome raw sequence data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6960509	75.61	97.14	96.21	SAMN08777087	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Illinois, USA – AD_STIC10_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914238	75.23	96.19	95.72	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884794	75.11	96.19	95.57	SAMN05300441	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088985	74.77	96.19	95.13	SAMEA104205862	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088995	74.77	96.19	95.13	SAMEA104205872	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414088	74.69	96.19	95.04	SAMN14444952	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6928339	74.69	96.19	95.04	SAMN08848259	Sludge metagenome raw sequence data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1661349	74.65	96.19	94.98	SAMEA4467324	Membrane bioreactor-based wastewater treatment plant - Reduction of Viral Diversity, Load and Infectious Capacity
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088984	74.65	96.19	94.98	SAMEA104205861	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088988	74.65	96.19	94.98	SAMEA104205865	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088991	74.65	96.19	94.98	SAMEA104205868	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088993	74.65	96.19	94.98	SAMEA104205870	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088994	74.65	96.19	94.98	SAMEA104205871	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR1027966	74.65	96.19	94.98	SAMN02393382	UluPandan WasteWater Sludge Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR1027975	74.65	96.19	94.98	SAMN02393385	UluPandan WasteWater Sludge Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR1027977	74.65	96.19	94.98	SAMN02393387	UluPandan WasteWater Sludge Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR12427562	74.65	96.19	94.98	SAMN15784010	Sludge metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR2125760	74.65	96.19	94.98	SAMN03921869	active sludge Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884420	74.65	96.19	94.98	SAMN05300435	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884789	74.65	96.19	94.98	SAMN05300440	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5204262	74.65	96.19	94.98	SAMN06267579	Wastewater treatment Type I Accumulibacter community from EBPR Bioreactor in Madison, WI, USA - TNR Reactor, Time I- 292min-Aaerobic_ RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5204263	74.65	96.19	94.98	SAMN06267577	Wastewater treatment Type I Accumulibacter community from EBPR Bioreactor in Madison, WI, USA - TNR Reactor, Time E -22min-Aerobic_ RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5204264	74.65	96.19	94.98	SAMN06267578	Wastewater treatment Type I Accumulibacter community from EBPR Bioreactor in Madison, WI, USA - TNR Reactor, Time F- 52min-Aerobic_ RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5369932	74.65	96.19	94.98	SAMN06711089	biofilm metagenome Raw sequence reads -Transcriptome-based analysis
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5369933	74.65	96.19	94.98	SAMN06711091	biofilm metagenome Raw sequence reads -Transcriptome-based analysis
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7286070	74.65	96.19	94.98	SAMN09378489	Mai Po Nature Reserve sediment metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884780	74.22	95.24	94.44	SAMN05300438	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6960549	73.93	95.24	94.06	SAMN08777615	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Illinois, USA – AD_UKC028_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8857870	73.87	95.24	93.99	SAMN11338667	wastewater metatranscriptome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414087	73.85	95.24	93.97	SAMN14444953	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914232	73.84	95.24	93.95	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884790	73.82	95.24	93.93	SAMN05300440	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR1027974	73.73	95.24	93.81	SAMN02393384	UluPandan WasteWater Sludge Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR1027978	73.73	95.24	93.81	SAMN02393388	UluPandan WasteWater Sludge Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5204210	73.73	95.24	93.81	SAMN06267575	Wastewater treatment Type I Accumulibacter community from EBPR Bioreactor in Madison, WI, USA - TNR Reactor, Time C-32min-Anaerobic_ RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5204212	73.73	95.24	93.81	SAMN06267574	Wastewater treatment Type I Accumulibacter community from EBPR Bioreactor in Madison, WI, USA - TNR Reactor, Time B -10min-Anaerobic_ RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5204261	73.73	95.24	93.81	SAMN06267576	Wastewater treatment Type I Accumulibacter community from EBPR Bioreactor in Madison, WI, USA - TNR Reactor, Time D- 0min-Aerobic_ RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6928341	73.73	95.24	93.81	SAMN08848259	Sludge metagenome raw sequence data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482248	73.01	94.29	92.89	SAMN13254272	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840780	73.00	94.29	92.89	SAMN06267355	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 9/18/14 B RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR12897914	72.99	94.29	92.87	SAMN16552184	A single-stage partial nitrification, anammox and denitratation (SPNADA) process for treating low C/N ratio wastewater in an air-lift internal circulation reactor: performance and microbial interaction
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9002409	72.96	94.29	92.84	SAMN09091782	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_B4L_H metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088990	72.96	94.29	92.84	SAMEA104205867	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7473382	72.96	94.29	92.83	SAMN09092707	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_C4L_LD metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088987	72.93	94.29	92.80	SAMEA104205864	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8857867	72.86	94.29	92.71	SAMN11338662	wastewater metatranscriptome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1960626	72.85	94.29	92.70	SAMEA104055887	Ultrasonic treatment was used treat the CEPT sludge. Metatranscriptomic analysis was used to characterize the microbial community of anaerobic digestion of Ultrasonic-treated CEPT sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884321	72.85	94.29	92.70	SAMN05300433	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5614827	72.85	94.29	92.70	SAMN07171605	biofilm metagenome Raw sequence reads -macro transcription for PHBV biofilm
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482237	72.82	94.29	92.65	SAMN13254266	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191811	72.82	94.29	92.65	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6032605	72.82	94.29	92.65	SAMN07632946	Activated sludge Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6960540	72.17	93.33	91.83	SAMN08777088	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Illinois, USA – AD_UKC030_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13151499	72.14	93.33	91.80	SAMN16929102	Metatranscriptomic raw reads for water samples of the Yangtze River, China
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840779	72.09	93.33	91.73	SAMN06267354	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 9/18/14 A RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840799	72.09	93.33	91.73	SAMN06267357	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 10/23/14 A1 RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR1027962	72.09	93.33	91.73	SAMN02393382	UluPandan WasteWater Sludge Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR12427561	72.07	93.33	91.71	SAMN15784011	Sludge metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR12217056	72.06	93.33	91.69	SAMN15525178	Engineered Biological Nitrogen Removal Processes Metagenome and Metatranscriptome Raw Sequence Reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884797	72.04	93.33	91.67	SAMN05300441	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6050738	72.04	93.33	91.66	SAMN07631056	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_D6L_HD metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482244	72.04	93.33	91.66	SAMN13254280	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914230	72.04	93.33	91.66	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884478	72.04	93.33	91.66	SAMN05300436	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840781	72.04	93.33	91.66	SAMN06267356	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 9/18/14 C RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840796	72.04	93.33	91.66	SAMN06267358	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 10/23/14 A2 RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840828	72.04	93.33	91.66	SAMN06267359	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 10/23/14 D RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8857868	72.01	93.33	91.63	SAMN11338665	wastewater metatranscriptome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884788	72.01	93.33	91.62	SAMN05300440	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6960797	71.97	93.33	91.58	SAMN08777086	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Illinois, USA – AD_STIC12_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482243	71.94	93.33	91.54	SAMN13254264	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191819	71.94	93.33	91.54	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13151503	71.94	93.33	91.54	SAMN16929098	Metatranscriptomic raw reads for water samples of the Yangtze River, China
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13151507	71.94	93.33	91.54	SAMN16929094	Metatranscriptomic raw reads for water samples of the Yangtze River, China
+Obelisk_Aindicus_SRR28543321_1017nt	SRR16068814	71.94	93.33	91.54	SAMN21619182	Complete genomes of 55 strains of the Rosoeobacter clade isolated from coastal biofilms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414102	71.42	92.38	90.87	SAMN14444948	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482245	71.39	92.38	90.84	SAMN13254278	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884282	71.38	92.38	90.82	SAMN05300432	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191814	71.28	92.38	90.70	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1661348	71.23	92.38	90.64	SAMEA4467323	Membrane bioreactor-based wastewater treatment plant - Reduction of Viral Diversity, Load and Infectious Capacity
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8490539	71.23	92.38	90.64	SAMN10817905	Bioreactor sludge sample Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8857871	71.23	92.38	90.64	SAMN11338666	wastewater metatranscriptome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815242	71.21	92.38	90.60	SAMEA4946416	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14793169	71.18	92.38	90.56	SAMN19678357	The anammox-partial denitrification process in an integrated granular sludge and fixed-biofilm reactor developed for mainstream wastewater treatment: performance and microbial interactions
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13151506	71.16	92.38	90.55	SAMN16929095	Metatranscriptomic raw reads for water samples of the Yangtze River, China
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191820	71.14	92.38	90.52	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840728	71.13	92.38	90.50	SAMN06267353	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 8/11/14 B green RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR12217057	71.13	92.38	90.50	SAMN15525177	Engineered Biological Nitrogen Removal Processes Metagenome and Metatranscriptome Raw Sequence Reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR16068811	71.13	92.38	90.50	SAMN21619185	Complete genomes of 55 strains of the Rosoeobacter clade isolated from coastal biofilms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9938999	71.13	92.38	90.50	SAMN12511914	Ecological Shifts in Sedimentary Microbiota in Urban Canals
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13151502	71.09	92.38	90.45	SAMN16929099	Metatranscriptomic raw reads for water samples of the Yangtze River, China
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884394	71.09	92.38	90.45	SAMN05300435	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884792	71.09	92.38	90.45	SAMN05300441	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191812	71.08	92.38	90.44	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8857866	71.08	92.38	90.44	SAMN11338663	wastewater metatranscriptome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482236	70.62	91.43	89.86	SAMN13254268	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884358	70.46	91.43	89.66	SAMN05300435	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884490	70.45	91.43	89.64	SAMN05300437	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884779	70.45	91.43	89.64	SAMN05300438	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414098	70.40	91.43	89.58	SAMN14444960	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088992	70.32	91.43	89.48	SAMEA104205869	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884125	70.31	91.43	89.47	SAMN05300432	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884784	70.31	91.43	89.47	SAMN05300439	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191821	70.30	91.43	89.45	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884778	70.23	91.43	89.36	SAMN05300438	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1960624	70.21	91.43	89.34	SAMEA104055885	Ultrasonic treatment was used treat the CEPT sludge. Metatranscriptomic analysis was used to characterize the microbial community of anaerobic digestion of Ultrasonic-treated CEPT sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11005196	70.21	91.43	89.34	SAMN13972398	Microbial DEHP degradation in denitrifying sediments
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11011819	70.21	91.43	89.34	SAMN13977994	Microbial DEHP degradation in denitrifying sediments
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6032600	70.21	91.43	89.34	SAMN07632946	Activated sludge Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191805	69.65	90.48	88.62	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414086	69.64	90.48	88.61	SAMN14444954	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1960625	69.63	90.48	88.59	SAMEA104055886	Ultrasonic treatment was used treat the CEPT sludge. Metatranscriptomic analysis was used to characterize the microbial community of anaerobic digestion of Ultrasonic-treated CEPT sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR2125784	69.63	90.48	88.59	SAMN03921871	active sludge Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414090	69.58	90.48	88.53	SAMN14444950	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9002408	69.57	90.48	88.53	SAMN09091782	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_B4L_H metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884473	69.56	90.48	88.51	SAMN05300436	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884783	69.54	90.48	88.49	SAMN05300439	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815271	69.52	90.48	88.46	SAMEA4946445	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14793170	69.50	90.48	88.43	SAMN19678356	The anammox-partial denitrification process in an integrated granular sludge and fixed-biofilm reactor developed for mainstream wastewater treatment: performance and microbial interactions
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6960507	69.46	90.48	88.38	SAMN08776836	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Illinois, USA – AD_UKC057_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191817	69.45	90.48	88.37	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414097	69.44	90.48	88.35	SAMN14444961	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840727	69.44	90.48	88.35	SAMN06267351	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 7/17/14 C RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815192	69.41	90.48	88.31	SAMEA4946366	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884349	69.39	90.48	88.30	SAMN05300433	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191813	69.35	90.48	88.24	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191809	68.80	89.52	87.54	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815273	68.75	89.52	87.47	SAMEA4946447	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840721	68.70	89.52	87.42	SAMN06267348	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 6/11/14 D RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482240	68.70	89.52	87.41	SAMN13254286	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191824	68.57	89.52	87.25	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191822	68.54	89.52	87.21	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815200	68.53	89.52	87.20	SAMEA4946374	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884485	68.04	88.57	86.58	SAMN05300437	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191803	68.02	88.57	86.54	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8857869	68.00	88.57	86.53	SAMN11338664	wastewater metatranscriptome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	ERR3253508	67.98	88.57	86.50	SAMEA5537197	Characterization of naphthenic acid degrading bacteria
+Obelisk_Aindicus_SRR28543321_1017nt	DRR110573	67.95	88.57	86.47	SAMD00098267	Metatranscriptome analysis of sludge microbiomes in MBRs treating heavy oil
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10932006	67.93	88.57	86.43	SAMN13895689	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5098046	67.93	88.57	86.43	SAMN06112474	bioreactor sludge metatranscriptome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884267	67.90	88.57	86.40	SAMN05300432	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414085	67.89	88.57	86.39	SAMN14444955	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14793172	67.89	88.57	86.38	SAMN19678354	The anammox-partial denitrification process in an integrated granular sludge and fixed-biofilm reactor developed for mainstream wastewater treatment: performance and microbial interactions
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815214	67.88	88.57	86.37	SAMEA4946388	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10932005	67.88	88.57	86.37	SAMN13895690	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3883943	67.86	88.57	86.34	SAMN05300433	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9002433	67.85	88.57	86.33	SAMN09091860	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_B6R_H metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7976299	67.84	88.57	86.32	SAMN08779588	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Illinois, USA – AD_UKC032_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191810	67.83	88.57	86.31	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191815	67.83	88.57	86.31	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815255	67.81	88.57	86.28	SAMEA4946429	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6050528	67.78	88.57	86.24	SAMN07631053	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_C2_LD metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191823	67.73	88.57	86.18	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR16068813	67.69	88.57	86.13	SAMN21619183	Complete genomes of 55 strains of the Rosoeobacter clade isolated from coastal biofilms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8369880	67.19	87.62	85.49	SAMN10639316	lignin degradation active groups and active  genes in the aquatic environment
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356693	67.16	87.62	85.46	SAMEA3923195	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6960799	67.13	87.62	85.42	SAMN08777064	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Japan – AD_JPNHW1_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR3253515	67.12	87.62	85.41	SAMEA5537204	Characterization of naphthenic acid degrading bacteria
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7976325	67.07	87.62	85.34	SAMN08779591	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Japan – AD_JPNHW2_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7976326	67.05	87.62	85.31	SAMN08779592	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Japan – AD_JPNHW3_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840722	67.02	87.62	85.28	SAMN06267349	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 7/17/14 B RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482246	67.02	87.62	85.27	SAMN13254276	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR2125785	67.02	87.62	85.27	SAMN03921874	active sludge Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191816	66.99	87.62	85.24	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884785	66.98	87.62	85.23	SAMN05300439	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191818	66.97	87.62	85.21	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191826	66.95	87.62	85.18	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815231	66.94	87.62	85.17	SAMEA4946405	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414084	66.88	87.62	85.10	SAMN14444956	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	SRR12217058	66.81	87.62	85.02	SAMN15525177	Engineered Biological Nitrogen Removal Processes Metagenome and Metatranscriptome Raw Sequence Reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR1763388	66.27	86.67	84.32	SAMN03220280	Initial activated sludge and aerobic granules RNA GCZ18 Transcriptome or Gene expression
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088986	66.27	86.67	84.32	SAMEA104205863	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR1763389	66.25	86.67	84.29	SAMN03220283	Final activated sludge and aerobic granules RNA GCZ19 Transcriptome or Gene expression
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6960801	66.21	86.67	84.25	SAMN08777063	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Japan – AD_JPNMR2_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5467091	66.11	86.67	84.12	SAMN06264913	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Total_1213_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191804	66.11	86.67	84.11	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5467139	65.97	86.67	83.94	SAMN06265209	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_T0_1 metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482241	65.50	85.71	83.34	SAMN13254284	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884480	65.39	85.71	83.21	SAMN05300436	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482247	65.39	85.71	83.21	SAMN13254274	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5098042	65.38	85.71	83.19	SAMN06112478	bioreactor sludge metatranscriptome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414095	65.34	85.71	83.14	SAMN14444963	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482235	65.33	85.71	83.12	SAMN13254270	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10972810	65.33	85.71	83.12	SAMN12187681	pig farm wastewater Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5098049	65.29	85.71	83.08	SAMN06112482	bioreactor sludge metatranscriptome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815203	65.29	85.71	83.07	SAMEA4946377	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191807	65.29	85.71	83.07	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356695	65.22	85.71	82.98	SAMEA3923196	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840723	65.05	85.71	82.77	SAMN06267350	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 7/17/14 B2 RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14793171	64.75	84.76	82.39	SAMN19678355	The anammox-partial denitrification process in an integrated granular sludge and fixed-biofilm reactor developed for mainstream wastewater treatment: performance and microbial interactions
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6047184	64.64	84.76	82.25	SAMN07660608	Metatranscriptomic analysis of anaerobic digestion
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191806	64.60	84.76	82.19	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482239	64.59	84.76	82.18	SAMN13254290	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6960551	64.55	84.76	82.13	SAMN08776820	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Illinois, USA – AD_STIC08_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10972808	64.51	84.76	82.08	SAMN12187683	pig farm wastewater Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7976295	64.50	84.76	82.07	SAMN08779558	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Illinois, USA – AD_UKC055_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191825	64.48	84.76	82.04	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR12897913	64.38	83.81	81.91	SAMN16552185	A single-stage partial nitrification, anammox and denitratation (SPNADA) process for treating low C/N ratio wastewater in an air-lift internal circulation reactor: performance and microbial interaction
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9002405	64.37	84.76	81.90	SAMN06265210	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_A3_L metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884487	64.37	84.76	81.90	SAMN05300437	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815198	64.35	84.76	81.87	SAMEA4946372	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815261	64.33	84.76	81.85	SAMEA4946435	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3501871	63.99	83.81	81.42	SAMN04957410	Integrative community analysis of tropical climate EBPR
+Obelisk_Aindicus_SRR28543321_1017nt	ERR3253514	63.87	83.81	81.27	SAMEA5537203	Characterization of naphthenic acid degrading bacteria
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482242	63.79	83.81	81.16	SAMN13254282	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13151498	63.79	83.81	81.16	SAMN16929103	Metatranscriptomic raw reads for water samples of the Yangtze River, China
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5098048	63.78	83.81	81.15	SAMN06112481	bioreactor sludge metatranscriptome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356745	63.66	83.81	81.01	SAMEA3923221	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815267	63.64	83.81	80.98	SAMEA4946441	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7976301	63.60	83.81	80.93	SAMN08779589	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Illinois, USA – AD_UKC048_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9002266	63.55	83.81	80.86	SAMN06266349	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_T0_4R metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13191808	63.53	83.81	80.83	SAMN14405149	Raw sequence reads from alternating micro-aerobic/anaerobic ammonium oxidizing microbiome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5208570	63.52	83.81	80.82	SAMN06264722	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_T0_4L metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840714	63.48	83.81	80.77	SAMN06267347	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 6/11/14 C2 RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR12217072	63.44	83.81	80.72	SAMN15525178	Engineered Biological Nitrogen Removal Processes Metagenome and Metatranscriptome Raw Sequence Reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8820972	63.05	82.86	80.22	SAMN11294113	Marine metagenomes Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482238	63.03	82.86	80.20	SAMN13254288	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10972807	62.88	82.86	80.01	SAMN12187684	pig farm wastewater Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352904	62.78	82.86	79.88	SAMEA3920712	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	SRR16914159	62.72	82.86	79.81	SAMN22563691	Polluted_river_water_with_POME Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3501868	62.70	82.86	79.78	SAMN04957407	Integrative community analysis of tropical climate EBPR
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840711	62.65	82.86	79.72	SAMN06267491	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 6/11/14 B RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815239	62.63	82.86	79.70	SAMEA4946413	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10972806	62.30	81.90	79.28	SAMN12187685	pig farm wastewater Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1661351	62.28	81.90	79.25	SAMEA4467326	Membrane bioreactor-based wastewater treatment plant - Reduction of Viral Diversity, Load and Infectious Capacity
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3501870	62.19	81.90	79.13	SAMN04957409	Integrative community analysis of tropical climate EBPR
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3501865	62.04	81.90	78.95	SAMN04957404	Integrative community analysis of tropical climate EBPR
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356697	61.94	81.90	78.81	SAMEA3923197	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5208575	61.75	81.90	78.57	SAMN06266362	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_T0_5L metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3476748	61.46	80.00	78.20	SAMN04922451	Pearl River SS-surface water metagenomic and metatranscriptomic
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11011818	61.44	80.95	78.18	SAMN13977995	Microbial DEHP degradation in denitrifying sediments
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815268	61.13	80.95	77.78	SAMEA4946442	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9002434	61.08	80.95	77.72	SAMN09091762	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_D4L_HD metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10402494	61.02	80.95	77.64	SAMN12815046	Metatranscriptome of activated sludge microbial communities from WWTP in Nijmegen, Gelderland, Netherland - WWTP Weurt
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9002163	60.97	80.95	77.57	SAMN09091783	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_T0_3 metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414083	60.95	80.95	77.55	SAMN14444957	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815227	60.90	80.95	77.49	SAMEA4946401	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352910	60.86	80.95	77.44	SAMEA3920715	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10932000	60.18	80.00	76.57	SAMN13895694	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352940	60.16	80.00	76.55	SAMEA3920730	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6284152	59.77	79.05	76.05	SAMN07998238	Viral diversity in Kampala wastewater and surface water
+Obelisk_Aindicus_SRR28543321_1017nt	ERR3253509	59.63	78.10	75.88	SAMEA5537198	Characterization of naphthenic acid degrading bacteria
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815215	59.59	79.05	75.83	SAMEA4946389	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815256	59.58	79.05	75.80	SAMEA4946430	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9938979	59.53	79.05	75.74	SAMN12511927	Ecological Shifts in Sedimentary Microbiota in Urban Canals
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10931998	59.50	79.05	75.71	SAMN13895696	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356735	59.48	79.05	75.68	SAMEA3923216	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815259	59.45	79.05	75.65	SAMEA4946433	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10932004	59.45	79.05	75.65	SAMN13895691	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414096	59.39	79.05	75.57	SAMN14444962	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7976310	59.39	79.05	75.57	SAMN08779559	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Illinois, USA – AD_UKC052_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815241	59.39	79.05	75.56	SAMEA4946415	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414101	59.28	79.05	75.43	SAMN14444949	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7286715	59.07	78.10	75.16	SAMN09378490	Mai Po Nature Reserve sediment metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6047185	58.96	77.14	75.02	SAMN07660609	Metatranscriptomic analysis of anaerobic digestion
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11241198	58.66	77.14	74.64	SAMN13567420	Metabolisms of Novel Methanogens in Mangrove Sediments
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815272	58.64	78.10	74.62	SAMEA4946446	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356719	58.56	78.10	74.51	SAMEA3923208	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6960550	58.51	78.10	74.45	SAMN08776835	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Illinois, USA – AD_UKC045_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR3253513	58.50	77.14	74.43	SAMEA5537202	Characterization of naphthenic acid degrading bacteria
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6050698	58.45	78.10	74.38	SAMN07631055	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_D5L_HD metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5098040	58.40	77.14	74.31	SAMN06112476	bioreactor sludge metatranscriptome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7976327	58.39	77.14	74.30	SAMN08779560	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Japan – AD_JPNMR1_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10972811	58.27	77.14	74.14	SAMN12187680	pig farm wastewater Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6960803	58.25	77.14	74.12	SAMN08777062	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Japan – AD_JPNTR3_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809111	58.10	77.14	73.92	SAMEA4935624	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815216	57.92	77.14	73.70	SAMEA4946390	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815199	57.91	77.14	73.68	SAMEA4946373	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356751	57.90	77.14	73.67	SAMEA3923224	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356705	57.86	77.14	73.62	SAMEA3923201	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5467090	57.80	77.14	73.54	SAMN06266342	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Total_1113_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10932001	57.79	77.14	73.53	SAMN13895693	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352938	57.79	77.14	73.53	SAMEA3920729	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1661352	57.77	76.19	73.51	SAMEA4467327	Membrane bioreactor-based wastewater treatment plant - Reduction of Viral Diversity, Load and Infectious Capacity
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5208572	57.76	77.14	73.50	SAMN06265955	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_C6L_LD metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9002164	57.69	77.14	73.41	SAMN06266359	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_A2_L metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6050716	57.68	77.14	73.40	SAMN07631058	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_T0_6R metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815262	57.63	77.14	73.33	SAMEA4946436	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9002437	57.55	77.14	73.23	SAMN09092708	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_T0_6L metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7976323	57.41	75.24	73.05	SAMN08779573	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Japan – AD_JPNNA4_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809049	57.37	76.19	73.00	SAMEA4935562	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9938988	57.12	75.24	72.68	SAMN12511931	Ecological Shifts in Sedimentary Microbiota in Urban Canals
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815260	57.02	76.19	72.56	SAMEA4946434	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356709	56.96	76.19	72.47	SAMEA3923203	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352914	56.84	76.19	72.32	SAMEA3920717	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10932003	56.83	76.19	72.31	SAMN13895692	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356699	56.83	76.19	72.31	SAMEA3923198	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7976300	56.79	76.19	72.26	SAMN08779587	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Illinois, USA – AD_UKC059_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815212	56.75	76.19	72.21	SAMEA4946386	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6960800	56.60	74.29	72.02	SAMN08776663	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Japan – AD_JPNMR3_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR4793857	56.50	75.24	71.89	SAMEA7077594	Temperature modulates stress response in anammox reactors
+Obelisk_Aindicus_SRR28543321_1017nt	ERR3253511	56.44	74.29	71.82	SAMEA5537200	Characterization of naphthenic acid degrading bacteria
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356761	56.38	75.24	71.73	SAMEA3923229	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815251	56.21	75.24	71.52	SAMEA4946425	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815253	56.21	75.24	71.52	SAMEA4946427	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10932009	56.13	75.24	71.42	SAMN13895686	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9002265	56.13	75.24	71.41	SAMN09091763	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_C3_LD metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9939000	56.12	74.29	71.41	SAMN12511913	Ecological Shifts in Sedimentary Microbiota in Urban Canals
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10932010	56.11	75.24	71.39	SAMN13895685	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352948	56.09	75.24	71.36	SAMEA3920734	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7976324	56.09	74.29	71.36	SAMN08779590	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Japan – AD_JPNNA5_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5208574	56.09	75.24	71.36	SAMN06266350	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_B4R_H metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6049586	56.06	75.24	71.33	SAMN07631327	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Gel_02_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8840725	56.01	75.24	71.27	SAMN06267352	Wastewater effluent complex algal communities from Wisconsin, to seasonally profile nutrient transformation and Carbon sequestration - JI 8/11/14 A brown RNA metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9002442	55.97	75.24	71.22	SAMN09092655	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_B6L_H metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5466364	55.84	75.24	71.05	SAMN06264536	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Gel_01_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR4793861	55.77	74.29	70.96	SAMEA7077598	Temperature modulates stress response in anammox reactors
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3501869	55.67	74.29	70.83	SAMN04957408	Integrative community analysis of tropical climate EBPR
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1661353	55.65	74.29	70.81	SAMEA4467328	Membrane bioreactor-based wastewater treatment plant - Reduction of Viral Diversity, Load and Infectious Capacity
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815258	55.48	74.29	70.60	SAMEA4946432	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815210	55.42	74.29	70.52	SAMEA4946384	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006512	55.38	74.29	70.47	SAMN08974413	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815211	55.34	74.29	70.42	SAMEA4946385	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356737	55.30	74.29	70.37	SAMEA3923217	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815240	55.28	74.29	70.34	SAMEA4946414	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356749	55.28	74.29	70.34	SAMEA3923223	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815230	55.27	74.29	70.33	SAMEA4946404	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10932008	55.27	74.29	70.33	SAMN13895687	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815217	55.23	74.29	70.27	SAMEA4946391	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815232	55.20	74.29	70.24	SAMEA4946406	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356707	55.18	74.29	70.21	SAMEA3923202	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6253161	55.05	74.29	70.05	SAMN07631328	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Cas_01_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8369881	54.78	72.38	69.71	SAMN10639315	lignin degradation active groups and active  genes in the aquatic environment
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356763	54.75	73.33	69.67	SAMEA3923230	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5467137	54.74	73.33	69.65	SAMN06266358	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_A1_L metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809052	54.72	73.33	69.63	SAMEA4935565	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5995669	54.60	72.38	69.47	SAMN07581526	Geospatial distribution of viral communities in tropical freshwater ecosystems
+Obelisk_Aindicus_SRR28543321_1017nt	ERR3253512	54.47	71.43	69.31	SAMEA5537201	Characterization of naphthenic acid degrading bacteria
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414089	54.36	73.33	69.17	SAMN14444951	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10932007	54.34	73.33	69.14	SAMN13895688	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352906	54.34	73.33	69.14	SAMEA3920713	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414100	54.25	73.33	69.03	SAMN14444958	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	DRR110572	54.10	72.38	68.83	SAMD00098266	Metatranscriptome analysis of sludge microbiomes in MBRs treating heavy oil
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815236	53.87	72.38	68.54	SAMEA4946410	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6284155	53.75	72.38	68.39	SAMN07998237	Viral diversity in Kampala wastewater and surface water
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352946	53.72	72.38	68.35	SAMEA3920733	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352954	53.70	72.38	68.33	SAMEA3920737	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815194	53.56	72.38	68.15	SAMEA4946368	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414093	53.55	72.38	68.14	SAMN14444965	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5466338	53.40	72.38	67.95	SAMN06264915	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Cas_02_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5466725	53.35	72.38	67.88	SAMN06266340	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_H2B_02_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6050483	53.34	72.38	67.87	SAMN07631052	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_C1_LD metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8438310	52.89	71.43	67.30	SAMN10350590	Metatranscriptome of freshwater microbial communities from Mississippi River, Louisiana, United States - Miss_Cont_RepB_0h
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815206	52.86	71.43	67.26	SAMEA4946380	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR1544599	52.81	71.43	67.20	SAMN02862044	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356741	52.79	71.43	67.16	SAMEA3923219	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356717	52.76	71.43	67.13	SAMEA3923207	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352922	52.75	71.43	67.11	SAMEA3920721	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815193	52.70	71.43	67.06	SAMEA4946367	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10931999	52.69	71.43	67.04	SAMN13895695	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414099	52.66	71.43	67.01	SAMN14444959	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356759	52.65	71.43	66.99	SAMEA3923228	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5466369	52.57	71.43	66.89	SAMN06266347	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Cas_03_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809127	52.56	71.43	66.88	SAMEA4935640	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5466337	52.53	71.43	66.84	SAMN06264914	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Oil_02_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8821107	52.49	69.52	66.79	SAMN11294117	Marine metagenomes Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9002443	52.04	70.48	66.22	SAMN09091777	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_D6R_HD metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815278	51.98	70.48	66.15	SAMEA4946452	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6254352	51.95	70.48	66.11	SAMN07631333	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Leu_01_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815246	51.92	70.48	66.07	SAMEA4946420	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	DRR110570	51.91	69.52	66.06	SAMD00098264	Metatranscriptome analysis of sludge microbiomes in MBRs treating heavy oil
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815254	51.87	70.48	66.00	SAMEA4946428	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9002267	51.86	70.48	65.99	SAMN06266349	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_T0_4R metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11241197	51.80	68.57	65.91	SAMN13567421	Metabolisms of Novel Methanogens in Mangrove Sediments
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5466366	51.79	70.48	65.89	SAMN06266338	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Gel_03_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9938997	51.68	66.67	65.76	SAMN12511915	Ecological Shifts in Sedimentary Microbiota in Urban Canals
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006519	51.21	69.52	65.16	SAMN08974406	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11005197	51.20	68.57	65.14	SAMN13972397	Microbial DEHP degradation in denitrifying sediments
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356701	51.19	69.52	65.13	SAMEA3923199	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356733	51.15	69.52	65.08	SAMEA3923215	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR4793876	51.04	69.52	64.95	SAMEA7077614	Temperature modulates stress response in anammox reactors
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13151501	51.02	68.57	64.92	SAMN16929100	Metatranscriptomic raw reads for water samples of the Yangtze River, China
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809101	50.86	68.57	64.71	SAMEA4935614	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3501863	50.49	67.62	64.25	SAMN04957402	Integrative community analysis of tropical climate EBPR
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6284157	50.39	67.62	64.12	SAMN07998235	Viral diversity in Kampala wastewater and surface water
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6050482	50.36	68.57	64.08	SAMN07631057	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_T0_2 metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3501867	50.34	67.62	64.05	SAMN04957406	Integrative community analysis of tropical climate EBPR
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352908	50.33	68.57	64.05	SAMEA3920714	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815275	50.31	68.57	64.02	SAMEA4946449	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006537	50.31	68.57	64.01	SAMN08974386	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356747	50.26	68.57	63.95	SAMEA3923222	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7687308	50.23	68.57	63.91	SAMN09094427	Metatranscriptome of freshwater microbial communities from Mississippi River, Louisiana, United States - Miss_Miss_RepB_8h
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809110	50.21	68.57	63.89	SAMEA4935623	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5208573	50.15	68.57	63.81	SAMN06264515	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_B5L_H metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356731	50.13	68.57	63.79	SAMEA3923214	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6253256	50.06	68.57	63.70	SAMN07631331	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Ile_02_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7687319	49.98	67.62	63.59	SAMN09094429	Metatranscriptome of freshwater microbial communities from Mississippi River, Louisiana, United States - Miss_Yuk_RepC_8h
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815202	49.66	67.62	63.19	SAMEA4946376	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809120	49.65	67.62	63.17	SAMEA4935633	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6960802	49.64	66.67	63.17	SAMN08776819	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Japan – AD_JPNNA6_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006513	49.60	67.62	63.11	SAMN08974414	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006576	49.60	67.62	63.11	SAMN08974425	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815226	49.58	67.62	63.08	SAMEA4946400	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356729	49.57	67.62	63.08	SAMEA3923213	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356703	49.55	67.62	63.05	SAMEA3923200	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809126	49.53	67.62	63.02	SAMEA4935639	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356739	49.52	67.62	63.01	SAMEA3923218	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815257	49.52	67.62	63.01	SAMEA4946431	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352936	49.50	67.62	62.99	SAMEA3920728	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815187	49.49	67.62	62.97	SAMEA4946361	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5467140	49.45	67.62	62.92	SAMN06265209	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_T0_1 metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6050643	49.43	67.62	62.89	SAMN07631054	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_D4R_HD metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5466727	49.43	67.62	62.89	SAMN06264535	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_H2B_01_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356721	49.42	67.62	62.88	SAMEA3923209	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR12581887	49.41	64.76	62.87	SAMN16047921	Metatranscriptome sequecing of the East China Sea
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352960	49.38	67.62	62.83	SAMEA3920740	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815190	49.38	67.62	62.83	SAMEA4946364	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815243	49.37	67.62	62.81	SAMEA4946417	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815264	49.36	67.62	62.81	SAMEA4946438	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815197	49.30	67.62	62.73	SAMEA4946371	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5466728	49.25	67.62	62.67	SAMN06265056	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Total_1013_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6254353	49.24	67.62	62.65	SAMN07631329	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Oil_03_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3501872	49.08	66.67	62.45	SAMN04957411	Integrative community analysis of tropical climate EBPR
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006569	48.77	66.67	62.06	SAMN08974415	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414092	48.74	66.67	62.02	SAMN14444966	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815244	48.70	66.67	61.96	SAMEA4946418	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352962	48.69	66.67	61.96	SAMEA3920741	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815208	48.69	66.67	61.95	SAMEA4946382	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006566	48.67	66.67	61.92	SAMN08974422	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352912	48.65	66.67	61.90	SAMEA3920716	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815209	48.60	66.67	61.84	SAMEA4946383	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356755	48.58	66.67	61.82	SAMEA3923226	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356725	48.55	66.67	61.78	SAMEA3923211	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356757	48.54	66.67	61.76	SAMEA3923227	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356743	48.53	66.67	61.74	SAMEA3923220	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006517	48.53	66.67	61.74	SAMN08974412	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6254351	48.49	66.67	61.70	SAMN07631332	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Ile_03_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5466365	48.44	66.67	61.63	SAMN06266343	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Oil_01_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8554348	48.24	65.71	61.39	SAMN10865667	Metatranscriptome of enriched activated sludge microbial communities from anaerobic digester in WTTP, New Holstein, Wisconsin, United States - AAT_UR_Ser2
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006523	48.05	65.71	61.14	SAMN08974383	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR13985615	48.04	63.81	61.12	SAMN18238572	Metatranscriptomes from lab-scale anaerobic digesters
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8554347	47.98	65.71	61.04	SAMN10864861	Metatranscriptome of enriched activated sludge microbial communities from anaerobic digester in WTTP, New Holstein, Wisconsin, United States - AAT_UR_Asp1
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006573	47.95	65.71	61.01	SAMN08974430	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7687300	47.88	64.76	60.92	SAMN09094609	Metatranscriptome of freshwater microbial communities from Mississippi River, Louisiana, United States - Miss_Miss_RepA_8h
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815221	47.88	65.71	60.92	SAMEA4946395	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006536	47.86	65.71	60.90	SAMN08974385	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006514	47.81	65.71	60.83	SAMN08974409	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352944	47.74	65.71	60.75	SAMEA3920732	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815263	47.70	65.71	60.69	SAMEA4946437	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10502071	47.69	65.71	60.68	SAMN06266361	Active sludge microbial communities from Klosterneuburg, Austria - Klosterneuburg WWTP active sludge MT KNB_A6L_L metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7402487	47.37	63.81	60.27	SAMN09463703	Microbial community diversity of Anammox reactor and  AnammoxDeNOx process
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006574	47.23	64.76	60.10	SAMN08974427	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815220	47.16	64.76	60.00	SAMEA4946394	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5466729	47.15	64.76	60.00	SAMN06266341	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_H2B_03_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815228	47.13	64.76	59.96	SAMEA4946402	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006492	47.04	64.76	59.85	SAMN08974398	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352920	47.02	64.76	59.83	SAMEA3920720	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1356753	47.00	64.76	59.81	SAMEA3923225	Studying the presence and selection of antibiotic resistance genes
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815205	46.97	64.76	59.76	SAMEA4946379	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809050	46.96	64.76	59.75	SAMEA4935563	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809076	46.71	63.81	59.43	SAMEA4935589	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809043	46.64	63.81	59.34	SAMEA4935556	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5098038	46.57	62.86	59.26	SAMN06112475	bioreactor sludge metatranscriptome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815183	46.48	63.81	59.14	SAMEA4946357	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6254893	46.40	63.81	59.04	SAMN07631334	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Leu_02_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815195	46.37	63.81	59.00	SAMEA4946369	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352952	46.30	63.81	58.91	SAMEA3920736	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6254984	46.28	63.81	58.89	SAMN07631335	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Leu_03_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7687335	46.28	62.86	58.88	SAMN09094203	Metatranscriptome of freshwater microbial communities from Mississippi River, Louisiana, United States - Miss_Yuk_RepA_8h
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352950	46.21	63.81	58.80	SAMEA3920735	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3501866	46.19	62.86	58.77	SAMN04957405	Integrative community analysis of tropical climate EBPR
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8438317	46.18	62.86	58.76	SAMN10350871	Metatranscriptome of freshwater microbial communities from Mississippi River, Louisiana, United States - Miss_Colum_RepC_8h
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006516	46.17	63.81	58.75	SAMN08974411	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006501	46.16	63.81	58.74	SAMN08974403	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809116	46.14	63.81	58.71	SAMEA4935629	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR1352934	46.10	63.81	58.66	SAMEA3920727	Influence of biodiversity on the functionality of activated sludge communities
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11241196	45.60	59.05	58.03	SAMN13567422	Metabolisms of Novel Methanogens in Mangrove Sediments
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006538	45.60	62.86	58.02	SAMN08974391	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006568	45.57	62.86	57.98	SAMN08974416	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815201	45.56	62.86	57.97	SAMEA4946375	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7687095	45.56	62.86	57.97	SAMN09094302	Metatranscriptome of freshwater microbial communities from Columbia River, Oregon, United States - Colum_Atlam_RepC_8h
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809079	45.51	62.86	57.91	SAMEA4935592	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006570	45.50	62.86	57.90	SAMN08974418	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7976356	45.48	61.90	57.86	SAMN08779594	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Japan – AD_JPNTR2_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815213	45.46	62.86	57.85	SAMEA4946387	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2815207	45.44	62.86	57.82	SAMEA4946381	Resistflow-INF-EFF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6255733	45.42	62.86	57.79	SAMN07631341	Active sludge microbial communities from Illinois, USA, of municipal wastewater-treating anaerobic digesters - ADurb_Met_01_SludgeMetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR8554419	45.41	62.86	57.78	SAMN10864919	Metatranscriptome of enriched activated sludge microbial communities from anaerobic digester in WTTP, New Holstein, Wisconsin, United States - AAT_UR_Leu2
+Obelisk_Aindicus_SRR28543321_1017nt	SRR9006498	45.38	62.86	57.74	SAMN08974400	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809062	45.36	62.86	57.71	SAMEA4935575	Resistflow-NFC-DNF-RNA data
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2809102	45.36	62.86	57.71	SAMEA4935615	Resistflow-NFC-DNF-RNA data

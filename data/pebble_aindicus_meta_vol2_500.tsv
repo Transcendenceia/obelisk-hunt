@@ -1,0 +1,501 @@
+QueryID	SubjectID	RawScore	%coverage	PBSscore	BioSample	Title
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524804	78.84	100.00	100.00	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524807	78.84	100.00	100.00	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17423266	78.84	100.00	100.00	SAMN24593383	activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748643	78.84	100.00	100.00	SAMN28990751	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748644	78.84	100.00	100.00	SAMN28990750	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748875	78.84	100.00	100.00	SAMN28991660	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748882	78.84	100.00	100.00	SAMN28991663	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23814900	78.84	100.00	100.00	SAMN26650569	Activated sludge and Biofilm Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23814902	78.84	100.00	100.00	SAMN26587893	Activated sludge and Biofilm Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23814904	78.84	100.00	100.00	SAMN26587886	Activated sludge and Biofilm Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24282774	78.84	100.00	100.00	SAMN34273902	Macrotranscription of reactor sample Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24282776	78.84	100.00	100.00	SAMN34273903	Reactor macrotranscription
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26196975	78.84	100.00	100.00	SAMN37538801	Metatranscriptomics
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748876	77.90	99.05	98.81	SAMN28991659	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748883	77.90	99.05	98.81	SAMN28991662	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748642	77.86	99.05	98.75	SAMN28990752	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24204643	77.86	99.05	98.75	SAMN34208290	Environmental samples from Antarctica and China for RNA virus discovery
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748879	76.99	98.10	97.65	SAMN28991656	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26196974	76.11	97.14	96.53	SAMN37538802	Metatranscriptomics
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748881	75.92	97.14	96.30	SAMN28991654	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524803	75.89	97.14	96.26	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524791	75.88	97.14	96.24	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524796	75.88	97.14	96.24	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524797	75.88	97.14	96.24	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524798	75.88	97.14	96.24	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524802	75.88	97.14	96.24	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524806	75.88	97.14	96.24	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524808	75.88	97.14	96.24	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17423268	75.88	97.14	96.24	SAMN24593381	activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR20718650	75.88	97.14	96.24	SAMN29774347	Hydrogenotrophic denitratation
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23814901	75.88	97.14	96.24	SAMN26587894	Activated sludge and Biofilm Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23814903	75.88	97.14	96.24	SAMN26587892	Activated sludge and Biofilm Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977139	75.88	97.14	96.24	SAMN38480276	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977140	75.88	97.14	96.24	SAMN38480276	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977141	75.88	97.14	96.24	SAMN38480276	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR27217538	74.94	96.19	95.04	SAMN38756680	swine wastewater Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524792	74.90	96.19	95.00	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524795	74.90	96.19	95.00	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524801	74.90	96.19	95.00	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039775	74.90	96.19	95.00	SAMN18395257	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039948	74.90	96.19	95.00	SAMN18395255	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17423265	74.90	96.19	95.00	SAMN24593384	activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17423267	74.90	96.19	95.00	SAMN24593382	activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414416	74.90	96.19	95.00	SAMN28673906	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748878	74.90	96.19	95.00	SAMN28991657	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748880	74.90	96.19	95.00	SAMN28991655	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748884	74.90	96.19	95.00	SAMN28991653	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748885	74.90	96.19	95.00	SAMN28991652	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24058844	74.07	95.24	93.94	SAMN33977252	Successional sulfadiazine exposure on biofilm in moving bed biofilm reactor (Metatranscriptomic sequencing)
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524799	74.01	95.24	93.87	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748874	74.01	95.24	93.87	SAMN28991661	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977152	74.01	95.24	93.87	SAMN38480272	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977153	74.01	95.24	93.87	SAMN38480272	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977154	74.01	95.24	93.87	SAMN38480272	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22032298	73.97	95.24	93.82	SAMN31384119	Expanding the diversity of Accumulibacter with a novel type and deciphering the transcriptional and morphological features among co-occurring strains
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977156	73.97	95.24	93.82	SAMN38480265	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977159	73.97	95.24	93.82	SAMN38480270	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977160	73.97	95.24	93.82	SAMN38480270	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977161	73.97	95.24	93.82	SAMN38480270	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977167	73.97	95.24	93.82	SAMN38480265	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977168	73.97	95.24	93.82	SAMN38480265	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039623	73.96	95.24	93.81	SAMN18395471	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039776	73.96	95.24	93.81	SAMN18395256	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748877	73.96	95.24	93.81	SAMN28991658	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22350629	73.96	95.24	93.81	SAMN31804886	Metagenomic and metatranscriptomic sequencing and assembly of Photogranules
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748639	73.09	94.29	92.71	SAMN28990755	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22032297	73.09	94.29	92.71	SAMN31384120	Expanding the diversity of Accumulibacter with a novel type and deciphering the transcriptional and morphological features among co-occurring strains
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039779	73.09	94.29	92.71	SAMN18395348	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414391	73.09	94.29	92.71	SAMN28673803	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22350627	73.05	94.29	92.65	SAMN31804888	Metagenomic and metatranscriptomic sequencing and assembly of Photogranules
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22350628	73.05	94.29	92.65	SAMN31804887	Metagenomic and metatranscriptomic sequencing and assembly of Photogranules
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22350630	73.05	94.29	92.65	SAMN31804885	Metagenomic and metatranscriptomic sequencing and assembly of Photogranules
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22350631	73.05	94.29	92.65	SAMN31804884	Metagenomic and metatranscriptomic sequencing and assembly of Photogranules
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22350632	73.05	94.29	92.65	SAMN31804883	Metagenomic and metatranscriptomic sequencing and assembly of Photogranules
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24204665	73.05	94.29	92.65	SAMN34208270	Environmental samples from Antarctica and China for RNA virus discovery
+Obelisk_Aindicus_SRR28543321_1017nt	SRR27217539	73.05	94.29	92.65	SAMN38756679	swine wastewater Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977162	72.50	93.33	91.95	SAMN38480269	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977164	72.50	93.33	91.95	SAMN38480269	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23971436	72.25	93.33	91.63	SAMN33912460	Surveillance of SARS-CoV-2 in environment and animal samples of the Huanan Seafood Market
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977157	72.22	93.33	91.60	SAMN38480271	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR25569716	72.21	93.33	91.59	SAMN36868454	Simultaneous anammox and denitrification (SAD) Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427068	72.21	93.33	91.59	SAMN28196543	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524800	72.20	93.33	91.57	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR18360457	72.17	93.33	91.53	SAMN26686463	Microbial interactions in thermophilic anaerobic digestion with carbon cloth revealed by high-throughput sequencing of microscale single flocs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524793	72.16	93.33	91.53	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26836581	72.15	93.33	91.51	SAMN38217933	Study the impact of sewage pollution on phages and viruses in urban rivers
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414344	72.14	93.33	91.50	SAMN28673798	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26836583	72.12	93.33	91.48	SAMN38217931	Study the impact of sewage pollution on phages and viruses in urban rivers
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039688	72.12	93.33	91.47	SAMN18395412	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23814898	72.12	93.33	91.47	SAMN26650725	Activated sludge and Biofilm Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23814899	72.12	93.33	91.47	SAMN26650723	Activated sludge and Biofilm Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977146	71.32	92.38	90.46	SAMN38480274	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039655	71.29	92.38	90.41	SAMN18395442	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24058839	71.27	92.38	90.39	SAMN33977257	Successional sulfadiazine exposure on biofilm in moving bed biofilm reactor (Metatranscriptomic sequencing)
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039797	71.24	92.38	90.35	SAMN18395332	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26196973	71.24	92.38	90.35	SAMN37538803	Metatranscriptomics
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977158	70.51	91.43	89.43	SAMN38480271	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977166	70.50	91.43	89.42	SAMN38480268	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23971566	70.36	91.43	89.24	SAMN33912459	Surveillance of SARS-CoV-2 in environment and animal samples of the Huanan Seafood Market
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11524790	70.31	91.43	89.17	SAMN14573882	Global Meta-Omics Survey of Microbiomes in Fecal Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24058838	69.64	90.48	88.32	SAMN33977258	Successional sulfadiazine exposure on biofilm in moving bed biofilm reactor (Metatranscriptomic sequencing)
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427066	69.62	90.48	88.30	SAMN28196545	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977147	69.60	90.48	88.28	SAMN38480274	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26836582	69.57	90.48	88.24	SAMN38217932	Study the impact of sewage pollution on phages and viruses in urban rivers
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977165	69.57	90.48	88.24	SAMN38480268	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039798	69.53	90.48	88.19	SAMN18395331	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24204630	69.50	90.48	88.14	SAMN34208302	Environmental samples from Antarctica and China for RNA virus discovery
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414402	69.44	90.48	88.07	SAMN28673802	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24204642	69.43	90.48	88.05	SAMN34208291	Environmental samples from Antarctica and China for RNA virus discovery
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17665573	68.73	89.52	87.18	SAMN25008067	Partial denitrification and anammox across different temperatures Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24058840	68.70	89.52	87.14	SAMN33977256	Successional sulfadiazine exposure on biofilm in moving bed biofilm reactor (Metatranscriptomic sequencing)
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414404	68.69	89.52	87.13	SAMN28673917	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977136	68.69	89.52	87.12	SAMN38480267	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039792	68.64	89.52	87.06	SAMN18395336	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR18711178	68.64	89.52	87.06	SAMN27489123	sludge transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17665577	68.64	89.52	87.05	SAMN25008067	Partial denitrification and anammox across different temperatures Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26836575	68.63	89.52	87.05	SAMN38217928	Study the impact of sewage pollution on phages and viruses in urban rivers
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039799	68.60	89.52	87.01	SAMN18395330	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977133	68.57	89.52	86.96	SAMN38480268	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17665576	68.20	88.57	86.50	SAMN25008067	Partial denitrification and anammox across different temperatures Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977155	68.03	88.57	86.29	SAMN38480271	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039983	67.83	88.57	86.03	SAMN18395545	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039922	67.83	88.57	86.03	SAMN18395574	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039654	67.80	88.57	85.99	SAMN18395443	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039781	67.78	88.57	85.97	SAMN18395346	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427069	67.77	88.57	85.96	SAMN28196542	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039624	67.75	88.57	85.93	SAMN18395470	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039782	67.72	88.57	85.89	SAMN18395345	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977138	67.29	87.62	85.35	SAMN38480266	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427026	67.05	87.62	85.04	SAMN28196560	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414393	67.04	87.62	85.03	SAMN28673927	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26836574	66.84	87.62	84.78	SAMN38217929	Study the impact of sewage pollution on phages and viruses in urban rivers
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17665575	66.84	87.62	84.77	SAMN25008067	Partial denitrification and anammox across different temperatures Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748641	66.80	87.62	84.73	SAMN28990753	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23314741	66.77	86.67	84.68	SAMN33016839	Hospital and urban wastewaters shape the structure and active resistome of environmental biofilms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977137	66.59	86.67	84.46	SAMN38480266	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23064322	66.15	86.67	83.90	SAMN32287982	Sequencing of SARS-CoV-2 in Wastewater-Washoe County
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427071	66.10	86.67	83.84	SAMN28196540	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427064	66.06	86.67	83.79	SAMN28196547	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17665574	66.01	86.67	83.72	SAMN25008067	Partial denitrification and anammox across different temperatures Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414400	66.00	86.67	83.71	SAMN28673920	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414392	65.96	86.67	83.66	SAMN28673928	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17665572	65.93	86.67	83.62	SAMN25008067	Partial denitrification and anammox across different temperatures Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977150	65.65	85.71	83.27	SAMN38480273	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039790	65.60	85.71	83.20	SAMN18395338	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23289499	65.37	85.71	82.92	SAMN32970147	Interkingdom microbial interactions revealed by comparative machine learning guided multi-omics in industrial scale biogas plants
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24404388	65.37	85.71	82.92	SAMN34510055	Interkingdom microbial interactions revealed by comparative machine learning guided multi-omics in industrial scale biogas plants
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039652	65.16	85.71	82.64	SAMN18395444	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19748640	65.03	85.71	82.48	SAMN28990754	Guangfu River samples Metagenome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23064345	64.95	84.76	82.38	SAMN32287961	Sequencing of SARS-CoV-2 in Wastewater-Washoe County
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977151	64.73	84.76	82.09	SAMN38480273	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17665580	64.70	84.76	82.06	SAMN25008067	Partial denitrification and anammox across different temperatures Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977148	64.49	84.76	81.80	SAMN38480274	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039780	64.47	84.76	81.77	SAMN18395347	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977149	64.44	84.76	81.74	SAMN38480273	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24204631	64.44	84.76	81.73	SAMN34208301	Environmental samples from Antarctica and China for RNA virus discovery
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039840	64.42	84.76	81.71	SAMN18395293	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977134	64.30	84.76	81.55	SAMN38480267	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414406	64.24	83.81	81.47	SAMN28673915	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23971513	64.20	84.76	81.42	SAMN33912361	Surveillance of SARS-CoV-2 in environment and animal samples of the Huanan Seafood Market
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977145	64.12	83.81	81.32	SAMN38480266	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR15179659	64.02	83.81	81.20	SAMN20292179	Microbial metatranscriptomics of suspended particalute matter in the Pearl River Estuary
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977163	63.97	83.81	81.14	SAMN38480269	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17665583	63.67	83.81	80.76	SAMN25008067	Partial denitrification and anammox across different temperatures Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427075	63.63	83.81	80.70	SAMN28196537	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17665584	63.56	82.86	80.61	SAMN25008067	Partial denitrification and anammox across different temperatures Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414340	63.48	83.81	80.52	SAMN28673882	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039982	63.46	83.81	80.48	SAMN18395546	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17665581	63.08	82.86	80.01	SAMN25008067	Partial denitrification and anammox across different temperatures Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17665582	62.96	82.86	79.85	SAMN25008067	Partial denitrification and anammox across different temperatures Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977135	62.92	82.86	79.81	SAMN38480267	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23289497	62.78	82.86	79.63	SAMN32970147	Interkingdom microbial interactions revealed by comparative machine learning guided multi-omics in industrial scale biogas plants
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24404386	62.78	82.86	79.63	SAMN34510055	Interkingdom microbial interactions revealed by comparative machine learning guided multi-omics in industrial scale biogas plants
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039863	62.58	82.86	79.37	SAMN18395174	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039947	62.43	82.86	79.19	SAMN18395553	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26196972	62.30	81.90	79.02	SAMN37538804	Metatranscriptomics
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427070	61.98	81.90	78.62	SAMN28196541	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427065	61.94	81.90	78.56	SAMN28196546	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427067	61.90	81.90	78.52	SAMN28196544	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR17665578	61.31	80.95	77.76	SAMN25008067	Partial denitrification and anammox across different temperatures Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414360	61.25	80.95	77.69	SAMN28673864	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR20649121	61.22	80.95	77.64	SAMN29774531	Hydrogenotrophic denitratation
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24058841	61.21	80.95	77.63	SAMN33977255	Successional sulfadiazine exposure on biofilm in moving bed biofilm reactor (Metatranscriptomic sequencing)
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706486	60.96	80.95	77.32	SAMN35331130	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039657	60.80	80.95	77.12	SAMN18395440	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414306	60.55	80.00	76.80	SAMN28673855	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414315	60.54	80.00	76.79	SAMN28673847	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039862	60.40	80.00	76.61	SAMN18395175	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414300	60.27	79.05	76.44	SAMN28673860	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414298	60.25	79.05	76.42	SAMN28673862	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26836573	59.99	80.00	76.09	SAMN38217930	Study the impact of sewage pollution on phages and viruses in urban rivers
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23289492	59.90	79.05	75.98	SAMN32970147	Interkingdom microbial interactions revealed by comparative machine learning guided multi-omics in industrial scale biogas plants
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24404329	59.90	79.05	75.98	SAMN34510482	Interkingdom microbial interactions revealed by comparative machine learning guided multi-omics in industrial scale biogas plants
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427074	59.35	79.05	75.27	SAMN28196538	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23314737	59.07	78.10	74.93	SAMN33016838	Hospital and urban wastewaters shape the structure and active resistome of environmental biofilms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR18711179	58.93	78.10	74.74	SAMN27489122	sludge transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039625	58.54	78.10	74.24	SAMN18395469	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR18771420	58.17	77.14	73.77	SAMN17674640	Metatranscriptome of feshwater microbial communities from Arden, United Kingdom - blythe_2019_sw_WHONDRS-S19S_0092
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856486	57.98	77.14	73.53	SAMN31233620	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977143	57.96	77.14	73.52	SAMN38480275	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977144	57.96	77.14	73.52	SAMN38480275	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039841	57.86	77.14	73.38	SAMN18395292	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039926	57.74	77.14	73.23	SAMN18395572	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039981	57.52	77.14	72.95	SAMN18395547	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039925	57.45	77.14	72.86	SAMN18395573	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26977142	57.06	76.19	72.36	SAMN38480275	Metatranscriptomic data of sludges in A/A/O units of 12 WWTPs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26442474	56.91	76.19	72.18	SAMN37881060	input and output water from a WWTP in Alicante: prokaryotic and viral fractions
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23998354	56.85	75.24	72.11	SAMN33957411	California sewage metatranscriptomes enriched for respiratory viruses
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23064289	56.80	73.33	72.05	SAMN32287987	Sequencing of SARS-CoV-2 in Wastewater-Washoe County
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039976	56.71	75.24	71.93	SAMN18395552	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856501	56.54	75.24	71.71	SAMN31233606	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR25498434	56.14	73.33	71.21	SAMN36760664	metagenomes (microbiomes) Raw sequence reads Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856497	55.76	74.29	70.72	SAMN31233610	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22715011	55.31	74.29	70.15	SAMN32144739	Micorbial composition and activity in oil reservoirs during air drive
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706575	55.29	74.29	70.12	SAMN35331213	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039977	55.00	74.29	69.76	SAMN18395551	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427061	54.83	73.33	69.55	SAMN28196564	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856503	54.77	73.33	69.47	SAMN31233608	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706842	54.76	74.29	69.46	SAMN35330970	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039887	54.69	72.38	69.37	SAMN18395606	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039593	54.51	73.33	69.14	SAMN18395497	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039732	54.51	73.33	69.13	SAMN18395176	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR25269043	54.14	70.48	68.66	SAMN36440580	Meta-transcriptome of soil samples
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427072	54.02	73.33	68.52	SAMN28196539	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427094	54.01	71.43	68.51	SAMN28196519	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427089	53.85	72.38	68.30	SAMN28196524	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24204640	53.84	72.38	68.28	SAMN34208293	Environmental samples from Antarctica and China for RNA virus discovery
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856493	53.84	72.38	68.28	SAMN31233614	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706706	53.65	72.38	68.05	SAMN35331218	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039810	53.63	72.38	68.02	SAMN18395320	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706852	53.56	72.38	67.93	SAMN35330961	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706709	53.38	72.38	67.70	SAMN35331216	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856504	53.23	71.43	67.52	SAMN31233604	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856506	52.84	71.43	67.02	SAMN31233602	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427092	52.64	71.43	66.76	SAMN28196521	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414299	52.63	71.43	66.76	SAMN28673861	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23289494	52.61	70.48	66.73	SAMN32970147	Interkingdom microbial interactions revealed by comparative machine learning guided multi-omics in industrial scale biogas plants
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24404331	52.61	70.48	66.73	SAMN34510482	Interkingdom microbial interactions revealed by comparative machine learning guided multi-omics in industrial scale biogas plants
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23998355	52.36	70.48	66.41	SAMN33957410	California sewage metatranscriptomes enriched for respiratory viruses
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24058842	52.23	70.48	66.24	SAMN33977254	Successional sulfadiazine exposure on biofilm in moving bed biofilm reactor (Metatranscriptomic sequencing)
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427081	52.21	70.48	66.22	SAMN28196531	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR18186818	52.15	69.52	66.14	SAMN22666653	Wastewater Surveillance for COVID-19 (AquaVitas/NWSS)
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26470717	51.86	70.48	65.78	SAMN37890189	Metagenomic and metatranscriptomic datasets of TAP-degrading consortium
+Obelisk_Aindicus_SRR28543321_1017nt	SRR20745294	51.64	69.52	65.50	SAMN29916343	HTC-composting-metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414401	51.57	69.52	65.41	SAMN28673919	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706523	51.48	70.48	65.29	SAMN35330989	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23083820	51.44	69.52	65.24	SAMN32742949	Implementation of Genomic Wastewater Based Biosurveillance for all Communicable Infectious Diseases
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856494	51.29	69.52	65.05	SAMN31233613	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23289498	51.27	68.57	65.03	SAMN32970147	Interkingdom microbial interactions revealed by comparative machine learning guided multi-omics in industrial scale biogas plants
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24404387	51.27	68.57	65.03	SAMN34510055	Interkingdom microbial interactions revealed by comparative machine learning guided multi-omics in industrial scale biogas plants
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414385	51.10	69.52	64.81	SAMN28673791	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427088	50.88	69.52	64.54	SAMN28196525	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856507	50.60	68.57	64.18	SAMN31233601	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23083778	50.43	68.57	63.97	SAMN32742946	Implementation of Genomic Wastewater Based Biosurveillance for all Communicable Infectious Diseases
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414407	50.06	67.62	63.49	SAMN28673914	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706785	49.86	67.62	63.23	SAMN35331147	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856505	49.81	67.62	63.17	SAMN31233603	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856487	49.64	67.62	62.96	SAMN31233619	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856496	49.60	67.62	62.91	SAMN31233611	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414421	49.58	65.71	62.89	SAMN28673901	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23915748	49.58	67.62	62.88	SAMN33815012	normal 16S rRNA amplicon of hot spring sediments.
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427093	49.29	65.71	62.52	SAMN28196520	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414418	49.13	65.71	62.31	SAMN28673904	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414417	48.97	66.67	62.12	SAMN28673905	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427080	48.87	66.67	61.99	SAMN28196532	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856495	48.81	66.67	61.90	SAMN31233612	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427090	48.76	66.67	61.84	SAMN28196523	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039658	48.74	65.71	61.82	SAMN18395439	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706626	48.62	65.71	61.67	SAMN35330855	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26349699	48.43	65.71	61.42	SAMN37724375	oxygen anammox cefalexin
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414387	48.17	63.81	61.10	SAMN28673807	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26349684	47.81	64.76	60.64	SAMN37724346	oxygen anammox cefalexin
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856498	47.76	65.71	60.57	SAMN31233609	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26349702	47.65	64.76	60.43	SAMN37724372	oxygen anammox cefalexin
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414403	47.49	64.76	60.23	SAMN28673918	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706540	47.43	64.76	60.16	SAMN35330957	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856492	47.29	64.76	59.98	SAMN31233615	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414388	47.29	64.76	59.98	SAMN28673806	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706791	47.23	64.76	59.90	SAMN35331142	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427078	47.17	64.76	59.83	SAMN28196534	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856508	47.04	64.76	59.67	SAMN31233600	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706607	46.93	64.76	59.52	SAMN35331184	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26516913	46.80	64.76	59.35	SAMN37915772	A Novel Tiled-Amplicon Sequencing Assay Targeting the Tomato Brown Rugose Fruit Virus (ToBRFV) Genome Reveals Widespread Distribution in Municipal Wastewater Treatment Systems in the Province of Ontario, Canada
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427087	46.76	62.86	59.31	SAMN28196526	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414318	46.68	62.86	59.21	SAMN28673844	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427079	46.42	63.81	58.88	SAMN28196533	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706594	46.42	63.81	58.87	SAMN35331196	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039837	46.33	61.90	58.76	SAMN18395295	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856491	46.28	63.81	58.70	SAMN31233616	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23083818	46.02	62.86	58.37	SAMN32742950	Implementation of Genomic Wastewater Based Biosurveillance for all Communicable Infectious Diseases
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26516917	45.73	63.81	58.01	SAMN37915770	A Novel Tiled-Amplicon Sequencing Assay Targeting the Tomato Brown Rugose Fruit Virus (ToBRFV) Genome Reveals Widespread Distribution in Municipal Wastewater Treatment Systems in the Province of Ontario, Canada
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856490	45.60	62.86	57.84	SAMN31233617	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706901	45.52	62.86	57.74	SAMN35330838	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856502	45.47	62.86	57.67	SAMN31233605	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427045	45.39	61.90	57.57	SAMN28196516	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26349703	45.35	60.00	57.52	SAMN37724371	oxygen anammox cefalexin
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427077	45.25	60.95	57.39	SAMN28196535	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414436	45.18	61.90	57.30	SAMN28673790	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706789	45.10	61.90	57.21	SAMN35331144	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23289500	45.10	61.90	57.20	SAMN32970147	Interkingdom microbial interactions revealed by comparative machine learning guided multi-omics in industrial scale biogas plants
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24404389	45.10	61.90	57.20	SAMN34510055	Interkingdom microbial interactions revealed by comparative machine learning guided multi-omics in industrial scale biogas plants
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414383	44.99	60.95	57.06	SAMN28673810	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26516914	44.98	62.86	57.05	SAMN37915771	A Novel Tiled-Amplicon Sequencing Assay Targeting the Tomato Brown Rugose Fruit Virus (ToBRFV) Genome Reveals Widespread Distribution in Municipal Wastewater Treatment Systems in the Province of Ontario, Canada
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26349700	44.93	60.00	56.99	SAMN37724374	oxygen anammox cefalexin
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26349727	44.93	60.95	56.99	SAMN37724341	oxygen anammox cefalexin
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427076	44.85	61.90	56.88	SAMN28196536	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856489	44.53	61.90	56.48	SAMN31233618	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706682	44.42	61.90	56.33	SAMN35331239	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706466	44.18	60.95	56.04	SAMN35330864	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414359	44.00	58.10	55.81	SAMN28673865	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26470716	43.90	60.95	55.68	SAMN37890190	Metagenomic and metatranscriptomic datasets of TAP-degrading consortium
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26349712	43.65	60.00	55.36	SAMN37724363	oxygen anammox cefalexin
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21856500	43.63	60.95	55.33	SAMN31233607	Systems Biology of Lipid Accumulating Organisms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24755491	43.59	59.05	55.28	SAMN35151703	metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427082	43.56	60.00	55.25	SAMN28196530	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039791	43.53	60.00	55.22	SAMN18395337	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706732	43.48	60.95	55.15	SAMN35331050	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706763	43.39	60.00	55.03	SAMN35330894	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19193831	42.95	60.00	54.48	SAMN27993045	Microbial nitrogen cycle - Meta-omics approach across 12 Swiss Lakes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706502	42.94	60.00	54.46	SAMN35331062	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039954	42.89	57.14	54.39	SAMN18395250	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26349705	42.65	58.10	54.10	SAMN37724343	oxygen anammox cefalexin
+Obelisk_Aindicus_SRR28543321_1017nt	ERR11547436	42.63	59.05	54.07	SAMEA113572358	Viral wastewater epidemiology by targeted and untargeted genomic sequencing
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19096028	42.32	59.05	53.68	SAMN28100805	Zoarces gilli Genome sequencing and assembly
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706758	42.30	58.10	53.65	SAMN35330896	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706883	42.17	59.05	53.48	SAMN35331175	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR18186844	42.05	58.10	53.33	SAMN25655991	Wastewater Surveillance for COVID-19 (AquaVitas/NWSS)
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414324	42.02	57.14	53.30	SAMN28673794	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706592	42.00	59.05	53.27	SAMN35331197	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706760	41.99	58.10	53.26	SAMN35330893	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26442472	41.95	59.05	53.21	SAMN37881062	input and output water from a WWTP in Alicante: prokaryotic and viral fractions
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706545	41.90	58.10	53.14	SAMN35330954	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706832	41.83	59.05	53.05	SAMN35330997	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24204645	41.54	57.14	52.68	SAMN34208288	Environmental samples from Antarctica and China for RNA virus discovery
+Obelisk_Aindicus_SRR28543321_1017nt	ERR11547414	41.52	58.10	52.67	SAMEA113572336	Viral wastewater epidemiology by targeted and untargeted genomic sequencing
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039656	41.52	56.19	52.66	SAMN18395441	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706550	41.49	58.10	52.62	SAMN35330842	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23314740	41.44	58.10	52.56	SAMN33016841	Hospital and urban wastewaters shape the structure and active resistome of environmental biofilms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706555	41.42	58.10	52.53	SAMN35330882	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22366012	41.40	56.19	52.51	SAMN31761123	Sequencing of marine microplastic and glass particles biofilm communities
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706532	41.15	57.14	52.19	SAMN35330981	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR18186993	41.03	56.19	52.03	SAMN25655992	Wastewater Surveillance for COVID-19 (AquaVitas/NWSS)
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23083787	40.90	57.14	51.88	SAMN32742898	Implementation of Genomic Wastewater Based Biosurveillance for all Communicable Infectious Diseases
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039777	40.81	57.14	51.77	SAMN18395350	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26349722	40.81	55.24	51.76	SAMN37724354	oxygen anammox cefalexin
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23971561	40.64	55.24	51.55	SAMN33912454	Surveillance of SARS-CoV-2 in environment and animal samples of the Huanan Seafood Market
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414381	40.56	56.19	51.45	SAMN28673812	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706718	40.42	57.14	51.27	SAMN35331117	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706841	40.28	55.24	51.08	SAMN35330971	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26892013	40.22	57.14	51.01	SAMN34537810	Comprehensive Wastewater Sequencing Reveals Community and Variant Dynamics of the Collective Human Virome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706513	40.13	57.14	50.90	SAMN35331052	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26470714	40.09	56.19	50.85	SAMN37890192	Metagenomic and metatranscriptomic datasets of TAP-degrading consortium
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414333	39.73	53.33	50.39	SAMN28673888	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26442473	39.63	56.19	50.26	SAMN37881061	input and output water from a WWTP in Alicante: prokaryotic and viral fractions
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26442471	39.51	56.19	50.11	SAMN37881063	input and output water from a WWTP in Alicante: prokaryotic and viral fractions
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706831	39.51	56.19	50.11	SAMN35330998	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706588	39.26	55.24	49.80	SAMN35331201	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706576	39.20	55.24	49.71	SAMN35331212	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22366013	39.18	54.29	49.69	SAMN31761117	Sequencing of marine microplastic and glass particles biofilm communities
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414316	39.05	52.38	49.53	SAMN28673846	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706726	38.98	54.29	49.44	SAMN35331110	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706600	38.81	54.29	49.23	SAMN35331190	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22412863	38.78	54.29	49.18	SAMN31875416	metagenomic sequencing of tidal flat
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23083790	38.75	55.24	49.15	SAMN32742911	Implementation of Genomic Wastewater Based Biosurveillance for all Communicable Infectious Diseases
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24908291	38.69	53.33	49.07	SAMN35688771	54 Qinghai-Tibet Plateau lakes MAGs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706568	38.64	55.24	49.01	SAMN35331273	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706734	38.63	54.29	48.99	SAMN35331048	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706777	38.56	54.29	48.91	SAMN35331155	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706601	38.49	55.24	48.82	SAMN35331189	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706563	38.48	54.29	48.81	SAMN35331277	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706895	38.44	54.29	48.76	SAMN35330914	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706581	38.44	54.29	48.75	SAMN35331207	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427085	38.40	53.33	48.71	SAMN28196528	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414379	38.40	53.33	48.71	SAMN28673814	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23083784	38.17	54.29	48.41	SAMN32742943	Implementation of Genomic Wastewater Based Biosurveillance for all Communicable Infectious Diseases
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414389	38.16	53.33	48.39	SAMN28673805	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24755489	38.15	52.38	48.38	SAMN35151705	metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706584	38.07	53.33	48.29	SAMN35331205	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26349728	38.06	50.48	48.28	SAMN37724340	oxygen anammox cefalexin
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706664	37.97	53.33	48.16	SAMN35330937	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23083716	37.92	54.29	48.10	SAMN32742940	Implementation of Genomic Wastewater Based Biosurveillance for all Communicable Infectious Diseases
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039723	37.73	51.43	47.85	SAMN18395381	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	ERR11547411	37.54	53.33	47.61	SAMEA113572333	Viral wastewater epidemiology by targeted and untargeted genomic sequencing
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26349723	37.27	49.52	47.27	SAMN37724353	oxygen anammox cefalexin
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19427041	36.91	51.43	46.81	SAMN28196518	Mesocosm sludge bioreactors under sustained 3-chloroaniline (3-CA) stress (with controls) Metagenome and Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706840	36.91	52.38	46.81	SAMN35330972	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706618	36.90	52.38	46.81	SAMN35331084	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23971562	36.80	49.52	46.68	SAMN33912455	Surveillance of SARS-CoV-2 in environment and animal samples of the Huanan Seafood Market
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23998353	36.80	52.38	46.68	SAMN33957412	California sewage metatranscriptomes enriched for respiratory viruses
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24058843	36.80	50.48	46.67	SAMN33977253	Successional sulfadiazine exposure on biofilm in moving bed biofilm reactor (Metatranscriptomic sequencing)
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706696	36.72	52.38	46.57	SAMN35330870	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26470711	36.68	51.43	46.52	SAMN37890195	Metagenomic and metatranscriptomic datasets of TAP-degrading consortium
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706723	36.65	51.43	46.49	SAMN35331113	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706776	36.65	52.38	46.48	SAMN35331156	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706583	36.57	51.43	46.38	SAMN35331206	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR18186898	36.55	50.48	46.36	SAMN25655989	Wastewater Surveillance for COVID-19 (AquaVitas/NWSS)
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706556	36.49	51.43	46.28	SAMN35330881	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706656	36.46	52.38	46.25	SAMN35330944	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706574	36.46	51.43	46.24	SAMN35331267	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19193841	36.43	52.38	46.20	SAMN27993039	Microbial nitrogen cycle - Meta-omics approach across 12 Swiss Lakes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706473	36.41	52.38	46.18	SAMN35331160	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24755497	36.38	51.43	46.14	SAMN35151698	metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414341	36.35	51.43	46.10	SAMN28673881	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414410	36.32	48.57	46.07	SAMN28673911	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26349683	36.27	47.62	46.00	SAMN37724347	oxygen anammox cefalexin
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706722	36.26	51.43	45.99	SAMN35331114	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706591	36.11	50.48	45.80	SAMN35331198	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26470718	36.09	51.43	45.78	SAMN37890188	Metagenomic and metatranscriptomic datasets of TAP-degrading consortium
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23083806	36.07	51.43	45.75	SAMN32742902	Implementation of Genomic Wastewater Based Biosurveillance for all Communicable Infectious Diseases
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039687	36.05	50.48	45.73	SAMN18395413	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26470719	35.88	50.48	45.51	SAMN37890187	Metagenomic and metatranscriptomic datasets of TAP-degrading consortium
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706756	35.87	51.43	45.50	SAMN35330898	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706803	35.73	50.48	45.32	SAMN35331096	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706477	35.62	50.48	45.18	SAMN35331138	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706659	35.58	50.48	45.13	SAMN35330941	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR12204849	35.57	47.62	45.11	SAMN15514208	metagenomics on sewage samples
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039885	35.52	50.48	45.05	SAMN18395608	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23083822	35.45	50.48	44.96	SAMN32742948	Implementation of Genomic Wastewater Based Biosurveillance for all Communicable Infectious Diseases
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706711	35.36	50.48	44.85	SAMN35331214	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23998356	35.34	50.48	44.83	SAMN33957409	California sewage metatranscriptomes enriched for respiratory viruses
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706853	35.18	50.48	44.62	SAMN35330929	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24941435	35.15	49.52	44.58	SAMN35767271	Microbial nitrate-dependent anaerobic propane and butane oxidation coupled to anaerobic ammonium oxidation
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706644	35.04	49.52	44.45	SAMN35331025	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR20228058	34.97	48.57	44.35	SAMN29628503	Citric treatment on Digested Sludge (the Inoculum) Modifies and Redistributes Endogenous Humic Acids to Enhance Methane Production from Sewage Sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414301	34.93	45.71	44.31	SAMN28673859	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706582	34.92	50.48	44.29	SAMN35330868	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706856	34.88	50.48	44.24	SAMN35330926	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR21846309	34.84	47.62	44.19	SAMN31170918	mouse gut metagenome DNA-seq Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706859	34.83	50.48	44.18	SAMN35330922	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706506	34.78	49.52	44.11	SAMN35331058	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039836	34.78	47.62	44.11	SAMN18395296	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706833	34.75	49.52	44.08	SAMN35330978	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706501	34.71	49.52	44.02	SAMN35331063	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23314738	34.62	49.52	43.91	SAMN33016836	Hospital and urban wastewaters shape the structure and active resistome of environmental biofilms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039724	34.62	48.57	43.91	SAMN18395380	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414358	34.59	46.67	43.87	SAMN28673866	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706494	34.58	49.52	43.86	SAMN35331124	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19193845	34.55	49.52	43.82	SAMN27993053	Microbial nitrogen cycle - Meta-omics approach across 12 Swiss Lakes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706817	34.29	49.52	43.49	SAMN35331011	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26349685	34.29	47.62	43.49	SAMN37724345	oxygen anammox cefalexin
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22412877	34.27	47.62	43.47	SAMN31875403	metagenomic sequencing of tidal flat
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706597	34.25	49.52	43.44	SAMN35331193	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24908296	34.23	47.62	43.42	SAMN35688766	54 Qinghai-Tibet Plateau lakes MAGs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414435	34.04	47.62	43.17	SAMN28673799	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706828	34.04	49.52	43.17	SAMN35331001	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23083775	34.03	47.62	43.16	SAMN32742912	Implementation of Genomic Wastewater Based Biosurveillance for all Communicable Infectious Diseases
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26516912	33.84	48.57	42.92	SAMN37915773	A Novel Tiled-Amplicon Sequencing Assay Targeting the Tomato Brown Rugose Fruit Virus (ToBRFV) Genome Reveals Widespread Distribution in Municipal Wastewater Treatment Systems in the Province of Ontario, Canada
+Obelisk_Aindicus_SRR28543321_1017nt	SRR12204735	33.83	45.71	42.91	SAMN15514204	metagenomics on sewage samples
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706500	33.78	48.57	42.84	SAMN35331064	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706902	33.73	48.57	42.78	SAMN35330908	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24755493	33.68	46.67	42.71	SAMN35151702	metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23083786	33.61	48.57	42.63	SAMN32742942	Implementation of Genomic Wastewater Based Biosurveillance for all Communicable Infectious Diseases
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039806	33.53	47.62	42.53	SAMN18395189	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR18186985	33.52	45.71	42.52	SAMN25655959	Wastewater Surveillance for COVID-19 (AquaVitas/NWSS)
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706720	33.49	48.57	42.47	SAMN35331116	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19193830	33.44	48.57	42.41	SAMN27993046	Microbial nitrogen cycle - Meta-omics approach across 12 Swiss Lakes
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706514	33.40	48.57	42.36	SAMN35331051	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	ERR11547427	33.35	47.62	42.30	SAMEA113572349	Viral wastewater epidemiology by targeted and untargeted genomic sequencing
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24755496	33.33	46.67	42.27	SAMN35151699	metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22412864	33.31	47.62	42.25	SAMN31875415	metagenomic sequencing of tidal flat
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706589	33.30	47.62	42.24	SAMN35331200	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706653	33.12	47.62	42.00	SAMN35330849	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706816	33.10	47.62	41.99	SAMN35331012	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706721	33.02	48.57	41.88	SAMN35331115	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706820	32.98	47.62	41.83	SAMN35331008	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414314	32.92	46.67	41.75	SAMN28673848	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706801	32.89	47.62	41.71	SAMN35331097	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26470710	32.85	47.62	41.66	SAMN37890196	Metagenomic and metatranscriptomic datasets of TAP-degrading consortium
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706567	32.79	47.62	41.58	SAMN35331274	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706790	32.78	46.67	41.57	SAMN35331143	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706499	32.74	47.62	41.52	SAMN35331065	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706578	32.71	47.62	41.49	SAMN35331210	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24908302	32.68	43.81	41.45	SAMN35688761	54 Qinghai-Tibet Plateau lakes MAGs
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706498	32.62	47.62	41.37	SAMN35331066	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706885	32.61	46.67	41.36	SAMN35331173	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414317	32.60	44.76	41.34	SAMN28673845	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR18218718	32.57	46.67	41.31	SAMN26429451	Microbiome analysis for wastewater surveillance during COVID-19
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26470708	32.56	45.71	41.30	SAMN37890185	Metagenomic and metatranscriptomic datasets of TAP-degrading consortium
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23083771	32.47	47.62	41.19	SAMN32742914	Implementation of Genomic Wastewater Based Biosurveillance for all Communicable Infectious Diseases
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706610	32.45	46.67	41.16	SAMN35331181	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706764	32.41	46.67	41.11	SAMN35330890	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706484	32.39	47.62	41.08	SAMN35331132	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR18186931	32.37	45.71	41.05	SAMN22937876	Wastewater Surveillance for COVID-19 (AquaVitas/NWSS)
+Obelisk_Aindicus_SRR28543321_1017nt	ERR11547429	32.37	46.67	41.05	SAMEA113572351	Viral wastewater epidemiology by targeted and untargeted genomic sequencing
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706621	32.36	46.67	41.04	SAMN35331081	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414398	32.20	45.71	40.85	SAMN28673922	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR14039943	32.17	46.67	40.80	SAMN18395556	RNA Virome Composition is Shaped by Sampling Ecotype
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706695	32.10	46.67	40.71	SAMN35331227	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706867	32.03	46.67	40.62	SAMN35331261	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR19414304	31.95	43.81	40.52	SAMN28673857	RNA-Seq of Untreated Sewage to Assess COVID-19 and Endemic Viruses in India
+Obelisk_Aindicus_SRR28543321_1017nt	SRR18186988	31.85	45.71	40.40	SAMN22666660	Wastewater Surveillance for COVID-19 (AquaVitas/NWSS)
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706749	31.83	45.71	40.38	SAMN35331035	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23083756	31.83	46.67	40.37	SAMN32742896	Implementation of Genomic Wastewater Based Biosurveillance for all Communicable Infectious Diseases
+Obelisk_Aindicus_SRR28543321_1017nt	SRR22412866	31.80	45.71	40.33	SAMN31875413	metagenomic sequencing of tidal flat
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706693	31.80	46.67	40.33	SAMN35331229	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR26470715	31.79	45.71	40.33	SAMN37890191	Metagenomic and metatranscriptomic datasets of TAP-degrading consortium
+Obelisk_Aindicus_SRR28543321_1017nt	SRR23915747	31.79	44.76	40.32	SAMN33815013	normal 16S rRNA amplicon of hot spring sediments.
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706794	31.77	46.67	40.30	SAMN35331104	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	SRR24706485	31.77	46.67	40.29	SAMN35331131	South Florida - Rapid Acceleration of Diagnostics: Development and Proof-of-Concept Implementation of the South Florida Miami RADx-rad
+Obelisk_Aindicus_SRR28543321_1017nt	ERR11547422	31.71	44.76	40.22	SAMEA113572344	Viral wastewater epidemiology by targeted and untargeted genomic sequencing

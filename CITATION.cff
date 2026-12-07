@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use the obelisk-hunt scanner, decontamination FASTA filter, RT-PCR primers, or audit datasets, please cite this work."
+type: software
+title: "obelisk-hunt: Discovery, forensic audit, and decontamination reference for Clonal_eCLIP_Obelisk_1003nt"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/Transcendenceia/obelisk-hunt"
+authors:
+  - family-names: "Basayo Del Castillo"
+    given-names: "Jhon Marlon"
+    affiliation: "Independent Researcher, Trascendent, Vila-real, Spain"
+    email: "marlon@trascendent.es"
+keywords:
+  - Obelisks
+  - viroid-like RNA
+  - circular RNA
+  - eCLIP
+  - CLIP-seq
+  - nitrocellulose contamination
+  - Acinetobacter johnsonii
+  - Logan
+  - PebbleScout
+  - Rust
+preferred-citation:
+  type: article
+  title: "A clonal circular viroid-like RNA (Obelisk) co-contaminates commercial nitrocellulose membranes alongside Acinetobacter johnsonii and evades standard CLIP/eCLIP decontamination filters"
+  authors:
+    - family-names: "Basayo Del Castillo"
+      given-names: "Jhon Marlon"
+      affiliation: "Independent Researcher, Trascendent, Vila-real, Spain"
+      email: "marlon@trascendent.es"
+  year: 2026
+  month: 12
+  url: "https://github.com/Transcendenceia/obelisk-hunt"

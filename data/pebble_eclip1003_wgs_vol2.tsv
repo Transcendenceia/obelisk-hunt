@@ -1,0 +1,10 @@
+QueryID	SubjectID	RawScore	%coverage	PBSscore	BioSample	ScientificName
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	DYDO01	2.00	1.87	1.87	SAMN08767402	Pyxicephalus adspersus
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	BSBN01	1.00	0.93	0.93	SAMD00546473	Cunninghamia lanceolata
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	CBAADV01	1.00	0.93	0.93	SAMEA9143029	Lamium purpureum
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	JBNJLP01	1.00	0.93	0.93	SAMN46485703	Atherinomorus endrachtensis
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	JBKBOP01	1.00	0.93	0.93	SAMN45833000	Flavobacterium sp.
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	BAAHJL01	1.00	0.93	0.93	SAMD00886707	Effrenium voratum
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	CAUJMZ01	1.00	0.93	0.93	SAMEA112879411	Effrenium voratum
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	CAUJNA01	1.00	0.93	0.93	SAMEA112879412	Effrenium voratum
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	CAUJNB01	1.00	0.93	0.93	SAMEA112879420	Effrenium voratum

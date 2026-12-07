@@ -1,0 +1,6 @@
+QueryID	SubjectID	RawScore	%coverage	PBSscore	BioSample	ScientificName
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	UYOA01	82.91	77.57	77.57	SAMN07414803	wastewater metagenome
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	UYNX01	81.91	76.64	76.63	SAMN07414804	wastewater metagenome
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	PZQJ01	2.00	1.87	1.87	SAMN08767028	Pyxicephalus adspersus
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	PQDN01	1.00	0.93	0.93	SAMN08160600	wastewater metagenome
+Clonal_eCLIP_Obelisk_1003nt_SRR14842688	PQDQ01	1.00	0.93	0.93	SAMN08160603	wastewater metagenome

@@ -1,0 +1,128 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2.1cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{caption}
+
+\definecolor{navy}{HTML}{1B365D}
+\definecolor{tealaccent}{HTML}{0E7C7B}
+\hypersetup{colorlinks=true, linkcolor=navy, citecolor=navy, urlcolor=tealaccent}
+\captionsetup{font=small, labelfont=bf}
+
+\title{\textbf{A clonal circular viroid-like RNA (Obelisk) co-contaminates commercial nitrocellulose membranes alongside \textit{Acinetobacter johnsonii} and evades standard CLIP/eCLIP decontamination filters}}
+\author{Jhon Marlon Basayo Del Castillo\thanks{Independent Researcher, Trascendent, Vila-real, Spain. Correspondence: \texttt{marlon@trascendent.es}. Code and decontamination resource: \url{https://github.com/Transcendenceia/obelisk-hunt}.}}
+\date{Brief Communication / Technical Note (Preprint, 2026-12-07)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Commercial nitrocellulose membranes used in crosslinking and immunoprecipitation (CLIP/eCLIP/seCLIP) workflows are a documented source of cell-free bacterial RNA derived from \textit{Acinetobacter johnsonii} XBB1 (\texttt{CP010350.1}), which enters post-membrane-ligated Size-Matched Input (SMInput) libraries and is routinely mitigated by aligning reads against \texttt{CP010350.1} (Van Nostrand et al., \textit{Methods Mol. Biol.} 2017; Sahadevan et al., \textit{Nucleic Acids Res.} 2026). By mining petabase-scale sequencing archives (NCBI PebbleScout, Logan \texttt{s3://logan-pub}, and ENA) with a streaming assembly-graph circular-RNA scanner (\texttt{obelisk-hunt}), we discovered that this nitrocellulose-associated \textit{A. johnsonii} RNA fraction carries an unannotated, circular 1,003-nt viroid-like RNA (Obelisk), designated \textbf{\texttt{Clonal\_eCLIP\_Obelisk\_1003nt}}. This replicon forms an exact closed de Bruijn circle (40.88\% GC), folds into a thermodynamically stabilized circular rod-like structure (ViennaRNA 2.8.0 circular MFE $-322.40\;\text{kcal/mol}$, 69.0\% paired, dinucleotide-shuffle $Z = -8.11$), and encodes a canonical 216-aa Oblin-1 protein (94.44\% amino-acid identity to environmental \texttt{Obelisk\_000889}) initiated at a bacterial \texttt{GTG} start codon preceded by a canonical Shine-Dalgarno motif (\texttt{GAGGAA} at $-13..-8$). Across the 2021 human RNA-seq archive (\texttt{hrna\_2021}), 122/126 (96.8\%) hits $\ge 20\%$ coverage arise from nitrocellulose-based CLIP studies, including 41/132 (31.06\%) ENCODE \texttt{Control eCLIP} SMInput runs versus 0/686 canonical on-bead-ligated ENCODE \texttt{IP eCLIP} runs ($P = 8.66 \times 10^{-36}$) and 0/4,059 membrane-free human RBP-mapping runs (\texttt{fRIP}, \texttt{HyperTRIBE/STAMP}, native \texttt{RIP-Seq}; $P = 3.07 \times 10^{-65}$). Unlike wild \texttt{Obelisk\_000889} environmental relatives (diverging by 1.50\%--4.18\%), \texttt{Clonal\_eCLIP\_Obelisk\_1003nt} is 100.00\% identical (0 SNPs) across independent laboratories in North America and Europe and persists clonally (99.75\%, 2 SNPs over 802 nt) in a blind November 2026 mouse macrophage seCLIP study (\texttt{PRJNA1466807}). Because it is absent from \texttt{CP010350.1}, NCBI RefSeq, and 100 \textit{A. johnsonii} WGS DNA runs, it bypasses existing eCLIP decontamination indices. We provide a drop-in junction-padded decontamination FASTA (1,153 nt), validated diagnostic and divergent circular-junction RT-PCR primers for 1-day blank-membrane testing, and a GC-stratified purity audit---illustrated on 1,429 \textit{Acinetobacter}/Moraxellaceae runs and a second novel RNA-only Obelisk (\texttt{Obelisk\_Aindicus\_1017nt}, paired RNA vs.\ DNA $P = 1.78 \times 10^{-13}$)---that prevents false cellular host attribution in public bacterial transcriptomes.
+\end{abstract}
+
+\section{Introduction}
+Obelisks are a recently discovered class of $\sim 1$ kb circular, rod-like, viroid-like RNAs encoding a conserved protein superfamily (Oblin-1) that is widespread across human oral and gut metatranscriptomes as well as global wastewater and freshwater environments (Zheludev et al., \textit{Cell} 2024, \texttt{PMC11949080}). To date, only one cellular bacterial host lineage---the Gram-positive commensal \textit{Streptococcus sanguinis} (strain SK36)---has been experimentally verified, leaving the cellular host range of the vast majority of the $>21,000$ cataloged Obelisk lineages unknown.
+
+In parallel, functional genomics relies heavily on UV-crosslinking and immunoprecipitation protocols---including eCLIP, seCLIP, iCLIP, capCLIP, HITS-CLIP, and meCLIP---that transfer protein--RNA complexes from SDS-PAGE gels onto commercial nitrocellulose membranes prior to RNA excision and library construction. Nearly a decade ago, Van Nostrand et al.\ (\textit{Methods Mol. Biol.} 2017, \texttt{PMC5991800}) experimentally demonstrated by direct Trizol extraction of fresh, cell-free nitrocellulose membranes (with RNase, DNase, and no-RT controls) that standard commercial membranes harbor bona fide bacterial RNA matching \textit{Acinetobacter johnsonii} XBB1 (\texttt{CP010350.1}). They further established the biochemical mechanism explaining why this contaminant selectively enriches in Size-Matched Input (SMInput) libraries rather than canonical eCLIP immunoprecipitations (IP): canonical eCLIP IP performs 3' RNA adapter ligation \textit{on-bead prior to} SDS-PAGE and nitrocellulose transfer, whereas SMInput performs 3' RNA adapter ligation \textit{after} eluting RNA from the nitrocellulose membrane. An independent review and pilot analysis by Sahadevan, Sekaran, Hentze et al.\ (\textit{Nucleic Acids Res.} 2026, \texttt{PMC13171450}) recently confirmed that \textit{A. johnsonii} XBB1 remains the predominant nitrocellulose-derived contaminant in modern CLIP datasets.
+
+Standard eCLIP decontamination pipelines consequently include \textit{A. johnsonii} XBB1 (\texttt{CP010350.1}) in pre-alignment filtering indices. However, \texttt{CP010350.1} represents the chromosomal and plasmid DNA sequence of \textit{A. johnsonii}. Because Obelisks are extrachromosomal, RNA-only circular replicons absent from bacterial genomes and NCBI RefSeq, any Obelisk carried by nitrocellulose-embedded bacteria systematically evades \texttt{CP010350.1}-based filters. Here, using petabase-scale search (NCBI PebbleScout) and streaming assembly-graph analysis over Logan (\texttt{s3://logan-pub}, \texttt{PMC12424806}), we uncover, characterize, and provide computational and wet-lab reagents for this unannotated Obelisk contaminant, evaluate \textit{A. johnsonii} as a candidate Gram-negative host, and demonstrate a GC-stratified purity safeguard for archive-based host discovery.
+
+\section{Results}
+
+\subsection{Discovery and molecular characterization of \texttt{Clonal\_eCLIP\_Obelisk\_1003nt}}
+Screening the 2021 human RNA-seq index (\texttt{hrna\_2021}) in NCBI PebbleScout with stringent Obelisk centroids from Zheludev et al.\ (\textit{Cell} 2024) revealed a cluster of high-coverage hits matching environmental cluster \texttt{Obelisk\_000889} in ENCODE and independent CLIP/eCLIP datasets. Streaming assembly-graph reconstruction of Logan \texttt{.contigs.fa.zst} files with our Rust scanner \texttt{obelisk-hunt} independently recovered an exact closed circular de Bruijn self-loop (1,033 nt raw contig with exact 30-nt Minia/BCALM2 terminal overlap, trimming to a \textbf{1,003-nt circle}) at high depth across independent laboratories, including ENCODE/UCSD (\texttt{SRR14842688}, $394.1\times$), UT Southwestern (\texttt{SRR13067822}, $758.0\times$), and MRC-University of Glasgow (\texttt{SRR15520607}, $11.8\times$).
+
+In canonical \texttt{+Oblin-1} orientation (\texttt{decontamination/Clonal\_eCLIP\_Obelisk\_1003nt.fa}), \texttt{Clonal\_eCLIP\_Obelisk\_1003nt} displays all molecular and thermodynamic hallmarks of a bacterial-associated Obelisk (Figure~\ref{fig:struct}, Table~\ref{tab:fold}): (1) 1,003 nt circular RNA with 40.88\% GC, closely matching \textit{A. johnsonii} XBB1 (41.4\% GC); (2) a 216-aa Oblin-1 ORF initiated at bacterial \texttt{GTG} (nt 1..651; stop \texttt{TAA} at 649..651) sharing 94.44\% (204/216) ungapped AA identity with \texttt{Obelisk\_000889\_000001\_000001}, preceded by a canonical bacterial Shine-Dalgarno motif (\texttt{GAGGAA} at $-13..-8$) and retaining intact \texttt{GVGY} (\texttt{RYIGVGYKDKGNLR}) and Domain A (\texttt{SSFDGSPSWQEVSM}) motifs; (3) strong circular thermodynamic stabilization in ViennaRNA 2.8.0 (MFE $-322.40\;\text{kcal/mol}$, 68.99\% paired, $Z = -8.11$ vs.\ 100 Altschul-Erickson dinucleotide-preserving shuffles); and (4) 0 hits in NCBI RefSeq, 0 hits across 100 \textit{A. johnsonii} WGS DNA runs (83 indexed in Logan), and 1.50\%--4.18\% (15--42 nt) divergence from every cataloged relative across all 21,437 sequences in Zheludev et al.\ (\textit{Cell} 2024).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_structure_and_architecture.pdf}
+  \caption{\textbf{Molecular structure, thermodynamic stabilization, and decontamination/RT-PCR architecture of \texttt{Clonal\_eCLIP\_Obelisk\_1003nt}.} (\textbf{A}) Exact ViennaRNA 2.8.0 circular MFE 2D layout. (\textbf{B}) Native circular MFE vs.\ 100 Altschul-Erickson dinucleotide-preserving shuffles. (\textbf{C}) Linearized circular map with 150-nt junction wrap (1,153-nt filter) and validated RT-PCR assays.}
+  \label{fig:struct}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Exact circular thermodynamic folding (ViennaRNA 2.8.0, \texttt{md.circ = 1}, 100 dinucleotide-preserving shuffles; \texttt{data/viennarna\_folding.json}). Energies in kcal/mol.}
+  \label{tab:fold}
+  \footnotesize
+  \begin{tabular}{@{}lrrrrrrrr@{}}
+    \toprule
+    Sequence & Len (nt) & GC (\%) & Circ MFE & MFE/nt & Ens.\ FE & Paired (\%) & Shuf MFE (mean $\pm$ SD) & $Z$ \\
+    \midrule
+    \textbf{\texttt{Clonal\_eCLIP\_Obelisk\_1003nt}} & 1,003 & 40.88 & $-322.40$ & $-0.3214$ & $-338.63$ & 68.99 & $-250.67 \pm 8.85$ & \textbf{$-8.11$} \\
+    \textbf{\texttt{Obelisk\_Aindicus\_1017nt}} & 1,017 & 51.23 & $-385.50$ & $-0.3791$ & $-404.74$ & 70.80 & $-332.55 \pm 8.80$ & \textbf{$-6.02$} \\
+    \texttt{Obelisk\_000889} (\textit{Cell} 2024) & 1,005 & 40.90 & $-317.40$ & $-0.3158$ & $-333.80$ & 69.85 & $-249.53 \pm 8.15$ & \textbf{$-8.33$} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Protocol specificity and honest protocol-variant nuances}
+Auditing all 126 runs reaching $\ge 20\%$ query coverage in \texttt{hrna\_2021} (16 BioProjects; \texttt{data/audit\_eclip1003\_hrna15.tsv}) revealed extreme specificity to nitrocellulose CLIP workflows (Table~\ref{tab:spec}, Figure~\ref{fig:spec}): 122/126 (96.8\%, 13 BioProjects) arise from nitrocellulose CLIP protocols, including 41/132 (31.06\%) ENCODE \texttt{Control eCLIP} SMInput runs versus 0/686 (0.00\%) on-bead-ligated ENCODE \texttt{IP eCLIP} runs (two-sided Fisher's exact $P = 8.66 \times 10^{-36}$) and 0/4,059 (0.000\%) membrane-free human RBP runs across 358 studies (\texttt{fRIP-seq} 0/320, \texttt{HyperTRIBE/STAMP} 0/40, native \texttt{RIP-Seq} 0/3,699; $P = 3.07 \times 10^{-65}$). Non-canonical nitrocellulose CLIP variants---capCLIP (\texttt{PRJNA576078}, 28 hits), HITS-CLIP (\texttt{PRJNA676025}, 3 hits), meCLIP (\texttt{PRJNA614917}, \texttt{PRJNA725901}, 2 hits), and chimeric eCLIP (\texttt{PRJNA762304}, 2 Input + 2 IP)---do yield Obelisk-positive IP runs, warranting decontamination of both SMInput and IP libraries. The 4 non-CLIP \texttt{RNA-Seq} outliers (3.2\%) consist of 2 diverged wild relatives (\texttt{SRR12609421}, \texttt{SRR12609623}; 95.68\%--98.20\% id), 1 unassembled k-mer trace (\texttt{SRR14231757}), and 1 short 219-nt trace (\texttt{SRR16100916}).
+
+\begin{table}[htbp]
+  \centering
+  \caption{Protocol specificity of \texttt{Clonal\_eCLIP\_Obelisk\_1003nt} across human RBP-mapping assays ($\le 2021$).}
+  \label{tab:spec}
+  \footnotesize
+  \begin{tabular}{@{}llrrrrr@{}}
+    \toprule
+    Human Assay Cohort ($\le 2021$) & Nitrocellulose & Runs & Studies & Hits $\ge 20\%$ & Rate & Two-sided Fisher $P$ \\
+    \midrule
+    \textbf{ENCODE \texttt{Control eCLIP} (SMInput)} & Yes & 132 & 1 & \textbf{41} & \textbf{31.06\%} & Reference \\
+    ENCODE canonical \texttt{IP eCLIP} & Yes (on-bead 3' lig.) & 686 & 1 & 0 & 0.00\% & $8.66 \times 10^{-36}$ \\
+    \texttt{fRIP-seq} (formaldehyde) & No & 320 & 6 & 0 & 0.00\% & --- \\
+    \texttt{HyperTRIBE} / \texttt{STAMP} & No & 40 & 7 & 0 & 0.00\% & $1.96 \times 10^{-26}$ (\texttt{fRIP}+\texttt{TRIBE}) \\
+    Native \texttt{RIP-Seq} (excl.\ CLIP) & No & 3,699 & 345 & 0 & 0.00\% & --- \\
+    \midrule
+    \textbf{All membrane-free RBP combined} & \textbf{No} & \textbf{4,059} & \textbf{358} & \textbf{0} & \textbf{0.000\%} & $\mathbf{3.07 \times 10^{-65}}$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_protocol_specificity_and_xray.pdf}
+  \caption{\textbf{Protocol specificity across human RBP assays and unbiased community X-ray of blind November 2026 seCLIP.} (\textbf{A}) Detection rates across human RBP protocols ($\le 2021$). (\textbf{B}) Audit of all 126 \texttt{hrna\_2021} positive runs. (\textbf{C}) Unbiased RefSeq classification of all 63 contigs $\ge 500$ nt in blind Nov 2026 mouse seCLIP \texttt{SMInput1} (\texttt{SRR38626602}).}
+  \label{fig:spec}
+\end{figure}
+
+\subsection{Intercontinental clonality (2012--2026), blind Nov 2026 replication, and \textit{A. johnsonii} candidate-host evaluation}
+Independent human CLIP reconstructions show 0 SNPs in 1,003 nt (100.000\% identity) across UCSD/ENCODE (\texttt{SRR14842688}), UT Southwestern (\texttt{SRR13067822}), and MRC-Glasgow (\texttt{SRR15520607}), with signal dating back to 2012 (\texttt{SRR390359}) and 2016 (\texttt{SRR2125766}, $735.8\times$; \texttt{SRR2845187}). Blindly querying a November 2026 mouse macrophage seCLIP study (\texttt{PRJNA1466807}, NovaSeq X Plus) confirmed 2/2 indexed \texttt{SMInput} replicates positive (\texttt{SRR38626602}: 802-nt contig, $12.4\times$, 2 SNPs = 99.751\% id; \texttt{SRR38626601}: 563-nt contig, $8.0\times$; Figure~\ref{fig:forensics}A).
+
+Across 10 CLIP/eCLIP/seCLIP runs (5 labs, 3 eukaryotic clades), chromosomal 10-kb bin mapping showed \textit{R. pickettii} 12J and \textit{F. johnsoniae} UW101 flat at 0.8\%--1.6\% (conserved 16S/23S rRNA only; Spearman $\rho = 0.150, 0.512$), whereas \textit{A. johnsonii} XBB1 spanned 21.1\%--27.1\% at coarse stride (up to 61.4\% fine stride; $\rho = 0.720 / 0.897$; Figure~\ref{fig:forensics}B). In the unbiased 63-contig ($\ge 500$ nt) RefSeq X-ray of \texttt{SRR38626602}, 44/63 (69.8\%) classified to \textit{Acinetobacter}, 5/63 (7.9\%) returned \texttt{NO\_REFSEQ\_HIT} (led by \texttt{Clonal\_eCLIP\_Obelisk\_1003nt}), 3/63 (4.8\%) matched \textit{Mus musculus}, and all 11 minor waterborne non-rRNA contigs dropped to 0.0\% in ENCODE and UTSW. Thus, \textit{A. johnsonii} is the sole persistent bacterial partner across laboratories and a high-confidence, experimentally falsifiable candidate Gram-negative host.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig3_clonality_and_gc_forensics.pdf}
+  \caption{\textbf{Intercontinental clonality, \textit{A. johnsonii} chromosomal dominance, and GC-stratified purity forensics.} (\textbf{A}) Clonality of nitrocellulose isolates vs.\ wild environmental relatives. (\textbf{B}) Chromosomal 10-kb bin coverage across 10 runs in 5 labs. (\textbf{C}) Paired RNA vs.\ DNA proof for \texttt{Obelisk\_Aindicus\_1017nt} ($P = 1.78 \times 10^{-13}$). (\textbf{D}) High-GC ($\ge 60\%$) contig X-ray refuting axenic purity in \texttt{PRJNA1095642}.}
+  \label{fig:forensics}
+\end{figure}
+
+\subsection{Petabase-scale \textit{Acinetobacter} isolate audit (1,429 runs) and GC-stratified purity forensics}
+Scanning 1,429 ENA/Logan runs (1,311 indexed \texttt{ok}: 597 non-\textit{baumannii} \textit{Acinetobacter}, 44 other Moraxellaceae, 550 \textit{A. baumannii}, plus 37 \textit{A. indicus} and 83 \textit{A. johnsonii} WGS DNA negative controls with 0 hits) yielded 46 raw circular/Oblin candidates, of which 43 mapped to bacterial DNA/plasmids in RefSeq, leaving 3 RefSeq-absent Obelisks: (1) novel RNA-only \texttt{Obelisk\_Aindicus\_1017nt} (1,017 nt, 51.23\% GC, 227-aa Oblin-1, 0 shared 20-mers vs.\ \textit{Cell} 2024, paired sludge RNA 26/26 vs.\ DNA 0/20, $P = 1.78 \times 10^{-13}$; Figure~\ref{fig:forensics}C), whose apparent axenic host attribution in \texttt{PRJNA1095642} was refuted by our high-GC ($\ge 60\%$) X-ray revealing 36 activated-sludge contigs (\textit{Planctomycetaceae} \texttt{WYBS01}) peaking in \texttt{SRR28543321} (Figure~\ref{fig:forensics}D); and (2--3) two \textit{A. baumannii} hits (\texttt{PRJNA400082} \texttt{Obelisk\_000674}; \texttt{PRJNA768278} \texttt{Obelisk-iota}/\texttt{epsilon}) immediately falsified by high-GC murine (\textit{Adlercreutzia caecimuris}) and human oral (\textit{Actinomyces} spp.) contamination, alongside NovaSeq 6000 lane index hopping in organoid study \texttt{PRJNA788896} (33/33 poly-A runs).
+
+\section{Discussion, Practical Resources, and Limitations}
+Three actionable outcomes follow immediately: (1) CLIP/eCLIP/seCLIP pipelines should append our 1,153-nt junction-padded \texttt{decontamination/Clonal\_eCLIP\_Obelisk\_1003nt\_decontam\_filter.fa} alongside \texttt{CP010350.1} for both SMInput and IP libraries; (2) any RNA lab can test blank nitrocellulose strips (DNase I, RNase R, no-RT controls) in 1 day using our off-target-filtered RT-PCR primers (\texttt{decontamination/rt\_pcr\_primers.tsv}: \texttt{ObNC\_q} 165 bp, \texttt{ObNC\_circ} 348 bp spanning \texttt{1003->1}, \texttt{ObNC\_full} 981 bp); and (3) high-GC contig X-rays and paired RNA/DNA checks should be mandatory before assigning Obelisk cellular hosts from public SRA runs. \textbf{Limitations:} This study is strictly computational; wet-lab RT-PCR on blank nitrocellulose and cultured \textit{A. johnsonii} isolates is required to confirm cellular replication, and nitrocellulose lot metadata are absent from SRA records.
+
+\section{Methods and Availability}
+Petabase sweeps used NCBI PebbleScout and ENA Portal metadata; exact two-sided Fisher $P$-values were computed offline (\texttt{scripts/reproduce\_all\_stats.py}). Assembly-graph circular RNA scanning used our Rust CLI \texttt{obelisk-hunt} (edition 2024, \texttt{unsafe\_code = "forbid"}). Circular folding used ViennaRNA 2.8.0 (\texttt{RNA.md(circ=1)}, 100 Altschul-Erickson dinucleotide shuffles, \texttt{seed = 42}). Primers used SantaLucia (1998) nearest-neighbor thermodynamics with zero 15-mer 3'-end off-targets in \texttt{CP010350.1}, \texttt{CP001068.1}, and \texttt{CP000685.1}. All code, FASTA filters, primers, data, and deterministic verification scripts are publicly archived at \url{https://github.com/Transcendenceia/obelisk-hunt}. \textbf{Disclosures:} No competing interests. LLM-assisted software engineering and data-audit tooling (Angie / OpenClaw) was used under human supervision; all numerical results, sequences, folding runs, and citations were deterministically verified offline against public archives.
+
+\begin{thebibliography}{6}
+\small
+\bibitem{zheludev2024} Zheludev, I. N. et al.\ Viroid-like colonists of human microbiomes. \textit{Cell} \textbf{187}, 6521--6536.e18 (2024). \texttt{PMC11949080}.
+\bibitem{vannostrand2017} Van Nostrand, E. L. et al.\ Robust, Cost-Effective Profiling of RNA Binding Protein Targets with seCLIP. \textit{Methods Mol.\ Biol.} \textbf{1648}, 177--200 (2017). \texttt{PMC5991800}.
+\bibitem{sahadevan2026} Sahadevan, S., Sekaran, T., Hentze, M. W. et al.\ Signal or noise? RNA-binding proteins and the challenges of binding site assignments. \textit{Nucleic Acids Res.} \textbf{54}, gkag452 (2026). \texttt{PMC13171450}.
+\bibitem{chikhi2025} Chikhi, R. et al.\ Logan: Planetary-Scale Genome Assembly Surveys Life's Diversity. \textit{bioRxiv} (2025). \texttt{PMC12424806}.
+\bibitem{shiryev2024} Shiryev, S. A. \& Agarwala, R.\ Indexing and searching petabase-scale nucleotide resources (NCBI PebbleScout). \textit{Nature Methods} (2024).
+\bibitem{lorenz2011} Lorenz, R. et al.\ ViennaRNA Package 2.0. \textit{Algorithms Mol.\ Biol.} \textbf{6}, 26 (2011).
+\end{thebibliography}
+
+\end{document}

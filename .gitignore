@@ -1,0 +1,18 @@
+/target/
+*.swp
+__pycache__/
+.venv/
+# Large external reference downloads (re-downloadable from Stanford Cell 2024 / NCBI / ENA)
+refs/Clustered_Obelisks/
+refs/Clustered_Obelisks.tar.gz
+refs/._*
+data/A_johnsonii_XBB1_CP010350.fa
+data/F_johnsoniae_CP000685.fa
+data/R_pickettii_CP001068.fa
+data/pebble_centroids_*.tsv
+data/pilot_results.jsonl
+data/stringent_centroids.fa
+data/clinical_meta/PRJNA63443.tsv
+data/clinical_meta/*.csv
+# Local private correspondence drafts (never publish to GitHub)
+manuscript/outreach_drafts.md

@@ -1,0 +1,26 @@
+QueryID	SubjectID	RawScore	%coverage	PBSscore	BioSample	Title
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7550490	78.59	100.00	100.00	SAMN09691230	soil metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914231	78.59	100.00	100.00	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR5369931	78.59	100.00	100.00	SAMN06711092	biofilm metagenome Raw sequence reads -Transcriptome-based analysis
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914241	77.82	99.05	99.01	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914233	77.68	99.05	98.84	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914239	77.68	99.05	98.84	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914240	76.90	98.10	97.85	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914242	76.69	98.10	97.58	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR16068812	76.68	98.10	97.57	SAMN21619184	Complete genomes of 55 strains of the Rosoeobacter clade isolated from coastal biofilms
+Obelisk_Aindicus_SRR28543321_1017nt	SRR16759750	76.68	98.10	97.57	SAMN22826280	Complete genomes of 55 strains of the Rosoeobacter clade isolated from coastal biofilms
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088989	75.61	97.14	96.21	SAMEA104205866	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR7550489	75.61	97.14	96.21	SAMN09685464	soil metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR1027973	75.61	97.14	96.21	SAMN02393383	UluPandan WasteWater Sludge Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR1027976	75.61	97.14	96.21	SAMN02393386	UluPandan WasteWater Sludge Metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10482249	75.61	97.14	96.21	SAMN13254262	oil-contaminated sediment Transcriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10852001	75.61	97.14	96.21	SAMN13753691	Application of acidic conditions and inert-gas sparging to achieve high-efficiency N2O recovery during nitrite denitrificaion
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10852002	75.61	97.14	96.21	SAMN13753690	Application of acidic conditions and inert-gas sparging to achieve high-efficiency N2O recovery during nitrite denitrificaion
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6928338	75.61	97.14	96.21	SAMN08848259	Sludge metagenome raw sequence data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6928340	75.61	97.14	96.21	SAMN08848259	Sludge metagenome raw sequence data
+Obelisk_Aindicus_SRR28543321_1017nt	SRR6960509	75.61	97.14	96.21	SAMN08777087	Active sludge microbial communities of municipal wastewater-treating anaerobic digesters from Illinois, USA – AD_STIC10_MetaT metatranscriptome
+Obelisk_Aindicus_SRR28543321_1017nt	SRR10914238	75.23	96.19	95.72	SAMN13875377	activated sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	SRR3884794	75.11	96.19	95.57	SAMN05300441	sludge metagenome Raw sequence reads
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088985	74.77	96.19	95.13	SAMEA104205862	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	ERR2088995	74.77	96.19	95.13	SAMEA104205872	The influence of sludge retention time on the  expressed functional diversity of and biotransformation rates of micropollutants performed by a community originating from wastewater activated sludge
+Obelisk_Aindicus_SRR28543321_1017nt	SRR11414088	74.69	96.19	95.04	SAMN14444952	Metatranscriptomic sequencing of anaerobic digester sludge after electron acceptor addition
