@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use the obelisk-hunt scanner, decontamination FASTA filter, RT-PCR primers, or audit datasets, please cite this work."
 type: software
 title: "obelisk-hunt: Discovery, forensic audit, and decontamination reference for Clonal_eCLIP_Obelisk_1003nt"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-07"
 license: MIT
 repository-code: "https://github.com/Transcendenceia/obelisk-hunt"
