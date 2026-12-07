@@ -148,26 +148,30 @@ pub fn analyze_logan_stream<R: Read>(
     let mut cur_meta: Option<(u32, f32, Vec<Link>)> = None;
     let mut cur_seq: Vec<u8> = Vec::with_capacity(2048);
 
+    let mut local_votes: Vec<u32> = Vec::new();
     let mut flush_contig = |meta: (u32, f32, Vec<Link>), seq: Vec<u8>| {
         let (id, cov, links) = meta;
         total_contigs += 1;
         total_bp += seq.len();
 
         // 1. Direct known-Obelisk k-mer sweep across ALL contigs (even 40-100 nt).
-        let mut local_hits = 0usize;
+        local_votes.clear();
         if seq.len() >= 25 {
             for_each_canonical_21mer(&seq, 1, |kmer| {
                 if let Some(&ridx) = refs.dna_kmers.get(&kmer) {
-                    local_hits += 1;
-                    *ref_vote_counts.entry(ridx).or_insert(0) += 1;
+                    local_votes.push(ridx);
                 }
             });
         }
+        let local_hits = local_votes.len();
         if local_hits >= 2 {
             known_kmer_hits_total += local_hits;
             known_kmer_contigs += 1;
             if cov > known_kmer_max_cov {
                 known_kmer_max_cov = cov;
+            }
+            for &ridx in &local_votes {
+                *ref_vote_counts.entry(ridx).or_insert(0) += 1;
             }
         }
 
@@ -595,5 +599,65 @@ mod tests {
             assert_eq!(seq_sig_circular(&rotated), sig0);
             assert_eq!(seq_sig_circular(&revcomp(&rotated)), sig0);
         }
+    }
+
+    #[test]
+    fn analyze_logan_stream_ignores_single_stray_kmer_vote() {
+        let stray_kmer = b"ACGTACGTACGTACGTTTGCA";
+        let mut dna_kmers = HashMap::new();
+        for_each_canonical_21mer(stray_kmer, 1, |k| {
+            dna_kmers.insert(k, 0);
+        });
+        assert_eq!(dna_kmers.len(), 1);
+        let refs = RefIndex {
+            dna_kmers,
+            oblin_aa8: HashSet::new(),
+            names: vec!["Noise_Ref".to_owned()],
+        };
+
+        // Two separate contigs with only one matching 21-mer each must stay below threshold
+        // and must not populate `best_known_ref`.
+        let contig_a = format!("CCCC{}GGGG", String::from_utf8_lossy(stray_kmer));
+        let contig_b = format!("TTTT{}AAAA", String::from_utf8_lossy(stray_kmer));
+        let fasta_noise =
+            format!(">NOISE_1 ka:f:15.0\n{contig_a}\n>NOISE_2 ka:f:20.0\n{contig_b}\n");
+        let rep_noise = analyze_logan_stream(
+            Cursor::new(fasta_noise.as_bytes()),
+            "SRR_NOISE",
+            "Test org",
+            "PRJ_TEST",
+            "SAMN_TEST",
+            fasta_noise.len(),
+            &refs,
+        )
+        .expect("stream parse succeeds");
+        assert_eq!(rep_noise.known_kmer_hits_total, 0);
+        assert_eq!(rep_noise.known_kmer_contigs, 0);
+        assert_eq!(rep_noise.known_kmer_max_cov.to_bits(), 0.0f32.to_bits());
+        assert_eq!(
+            rep_noise.best_known_ref, None,
+            "single stray 21-mer per contig must not vote for best_known_ref"
+        );
+
+        // A single contig with >=2 matching 21-mers must count and vote.
+        let contig_hit = format!(
+            "CCCC{}GGGG{}TTTT",
+            String::from_utf8_lossy(stray_kmer),
+            String::from_utf8_lossy(stray_kmer)
+        );
+        let fasta_hit = format!(">HIT_1 ka:f:12.5\n{contig_hit}\n");
+        let rep_hit = analyze_logan_stream(
+            Cursor::new(fasta_hit.as_bytes()),
+            "SRR_HIT",
+            "Test org",
+            "PRJ_TEST",
+            "SAMN_TEST",
+            fasta_hit.len(),
+            &refs,
+        )
+        .expect("stream parse succeeds");
+        assert_eq!(rep_hit.known_kmer_hits_total, 2);
+        assert_eq!(rep_hit.known_kmer_contigs, 1);
+        assert_eq!(rep_hit.best_known_ref.as_deref(), Some("Noise_Ref"));
     }
 }

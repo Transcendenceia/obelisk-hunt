@@ -333,8 +333,13 @@ fn run_scan(
 }
 
 fn parse_positive_usize(raw: &str, name: &str) -> Result<usize> {
-    raw.parse::<usize>()
-        .with_context(|| format!("invalid integer for {name}: {raw:?}"))
+    let value = raw
+        .parse::<usize>()
+        .with_context(|| format!("invalid integer for {name}: {raw:?}"))?;
+    if value == 0 {
+        bail!("{name} must be >= 1");
+    }
+    Ok(value)
 }
 
 fn main() -> Result<()> {
@@ -376,5 +381,22 @@ fn main() -> Result<()> {
             )
         }
         other => bail!("unknown command: {other}"),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn parse_positive_usize_rejects_zero_and_invalid() {
+        assert!(parse_positive_usize("0", "threads").is_err());
+        assert!(parse_positive_usize("-1", "threads").is_err());
+        assert!(parse_positive_usize("abc", "max_mb").is_err());
+        assert_eq!(parse_positive_usize("1", "threads").expect("1 is valid"), 1);
+        assert_eq!(
+            parse_positive_usize("16", "max_mb").expect("16 is valid"),
+            16
+        );
     }
 }

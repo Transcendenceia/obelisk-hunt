@@ -20,7 +20,7 @@ Commercial nitrocellulose membranes used in CLIP/eCLIP/seCLIP protocols were pre
 Mining petabase-scale sequencing archives (NCBI PebbleScout, Logan `s3://logan-pub`, and ENA) with our Rust assembly-graph scanner (`obelisk-hunt`), we found that this nitrocellulose-borne *A. johnsonii* RNA fraction carries an **unannotated, circular 1,003-nt Obelisk (`Clonal_eCLIP_Obelisk_1003nt`)** that:
 
 - Forms **10 closed circular de Bruijn self-loops** (`1,003–1,004 nt`, GC `40.88%`) across 4 tightly linked clonal micro-haplotypes (`99.70%–100.00%` identity; `HapA` shows **0 SNPs** across 5 circles in UCSD/ENCODE, UT Southwestern, and MRC-Glasgow), replicates blindly in **ENCODE February 2025** (`15/60` SMInput vs. `1/54` IP, $P = 2.76 \times 10^{-4}$, peak `1,115.4×`), and persists in a blind **November 2026** mouse macrophage seCLIP dataset (`PRJNA1466807`: `99.75%`, 2 SNPs / `802 nt` and `99.47%`, 3 SNPs / `563 nt`).
-- Encodes a canonical **216-aa Oblin-1 protein** (`94.44%` AA identity to centroid `Obelisk_000889_000001_000001`; **`98.15%`** to European sludge relative `ERR2815270`) under strong purifying selection (**`dN/dS = 0.147–0.269`**). Initiates at a conserved bacterial **`GTG`** start codon (`6/6` clade members) with a canonical Shine–Dalgarno motif (`GAGGAA` at `−13..−8`, `76.9%` purine window); upstream in-frame candidates (`252 aa`, `234 aa`) are abolished by an in-frame `TAA` stop at codon `−15` in `ERR2809085`/`ERR2815270`.
+- Encodes a canonical **216-aa Oblin-1 protein** (`94.44%` AA identity to centroid `Obelisk_000889_000001_000001`; **`98.15%`** to European sludge relative `ERR2815270`) under strong purifying selection (**`dN/dS = 0.159–0.289`**). Initiates at a conserved bacterial **`GTG`** start codon (`6/6` clade members) with a canonical Shine–Dalgarno motif (`GAGGAA` at `−13..−8`, `76.9%` purine window); upstream in-frame candidates (`252 aa`, `234 aa`) are abolished by an in-frame `TAA` stop at codon `−15` in `ERR2809085`/`ERR2815270`.
 - Folds into a thermodynamically stabilized circular rod-like structure (`ViennaRNA 2.8.0`: MFE `−322.40 kcal/mol`, `69.0%` paired, **`Z = −8.11`**, comparable to *Cell* 2024 positive controls `Obelisk-alpha` `Z = −8.68` and `Obelisk-S.s` `Z = −10.48`) supported by a **double compensatory base pair (`100:396 U–A ↔ A–U`)** and 6–9 hemi-compensatory pairs.
 - Is **absent from `CP010350.1`, NCBI RefSeq, and 100 *A. johnsonii* WGS DNA runs** (`83 ok` in Logan), escaping existing `CP010350.1`-based eCLIP filters.
 - Shows extreme, multi-study nitrocellulose specificity in **exact calendar-year 2021 `hrna_2021` denominators** (`122/126 = 96.8%` CLIP across 13 BioProjects):
@@ -30,7 +30,7 @@ Mining petabase-scale sequencing archives (NCBI PebbleScout, Logan `s3://logan-p
   - **Calendar-year 2021 native non-CLIP `RIP-Seq`:** **`0/859`** (`99` studies; $P = 3.41 \times 10^{-52}$ vs. ENCODE 2021; study-level Fisher $P \le 1.61 \times 10^{-4}$ for $N_{\text{CLIP}} \le 100$).
   - **Direct multi-year Logan scan of `fRIP-seq` / `HyperTRIBE` / `STAMP`:** **`0/76 ok`** (`8` studies; vs. ENCODE Feb 2025 `15/60`, $P = 1.54 \times 10^{-6}$).
 
-This repository also documents a second novel RNA-only circular Obelisk (**`Obelisk_Aindicus_1017nt`**, `1,017 nt`, `227-aa` Oblin-1, `0` shared 20-mers against the 21,437 *Cell* 2024 stringent [`7,202`] + non-stringent [`14,235`] sequences, `dN/dS = 0.263` vs. 2014 reactor `SRR1171183`, paired metatranscriptome `26/26` vs. metagenome `0/20`, $P = 1.78 \times 10^{-13}$) together with a **GC-stratified purity audit** across 1,429 *Acinetobacter*/Moraxellaceae runs (`414` unique RNA / `465` total BioProjects).
+This repository also documents a second novel RNA-only circular Obelisk (**`Obelisk_Aindicus_1017nt`**, `1,017 nt`, `227-aa` Oblin-1, `0` shared 20-mers against the 21,437 *Cell* 2024 stringent [`7,202`] + non-stringent [`14,235`] sequences, `dN/dS = 0.237` vs. 2014 reactor `SRR1171183`, paired metatranscriptome `26/26` vs. metagenome `0/20`, $P = 1.78 \times 10^{-13}$) together with a **GC-stratified purity audit** across 1,429 *Acinetobacter*/Moraxellaceae runs (`414` unique RNA / `465` total BioProjects).
 
 ## Drop-in eCLIP / seCLIP Decontamination Filter
 
@@ -52,7 +52,7 @@ Three off-target-filtered primer pairs (`SantaLucia 1998` $T_m$ at `50 mM Na⁺`
 
 ## Repository Layout
 
-- `src/` — Rust `obelisk-hunt` scanner (`edition = 2024`, MSRV `1.85`, `unsafe_code = "forbid"`, Clippy pedantic clean, 8 unit tests, rotation-invariant O(n) circular ORF scoring, bounded zstd decompression, streaming JSONL).
+- `src/` — Rust `obelisk-hunt` scanner (`edition = 2024`, MSRV `1.85`, `unsafe_code = "forbid"`, Clippy pedantic clean, 10 unit tests, rotation-invariant O(n) circular ORF scoring, bounded zstd decompression, streaming JSONL).
 - `decontamination/` — Canonical circular FASTAs, 1,153-nt junction-padded filter, RT-PCR primer TSV, and `USAGE.md`.
 - `scripts/verify_decontam_kit.py` — Deterministic checks on FASTAs, revcomp rotation equivalence with `data/clonal_eclip_obelisk_1003nt.fa`, SantaLucia (1998) $T_m$, uniqueness, 3' dimers, and 10/10 closed-circle primer match.
 - `scripts/reproduce_all_stats.py` — Manifest-driven, assertion-backed offline verification of **every** manuscript statistic (Python 3 stdlib only; no hardcoded counts and no silent CI skips).

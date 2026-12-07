@@ -14,6 +14,7 @@ import difflib
 import json
 import math
 from collections import Counter, defaultdict
+from itertools import permutations
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -106,22 +107,42 @@ def cmh_test(tables: list[tuple[str, int, int, int, int]]) -> tuple[float, float
     return z * z, z, math.erfc(z / math.sqrt(2.0))
 
 
+def _ng86_codon_sites(codon: str) -> tuple[float, float]:
+    """Per-codon synonymous and nonsynonymous site counts excluding stop-producing changes."""
+    aa = CODON_TABLE[codon]
+    s_cnt = n_cnt = 0.0
+    for bp in range(3):
+        syn = nonsyn = 0
+        for alt in "ACGT":
+            if alt == codon[bp]:
+                continue
+            alt_aa = CODON_TABLE[codon[:bp] + alt + codon[bp + 1 :]]
+            if alt_aa == "*":
+                continue
+            if alt_aa == aa:
+                syn += 1
+            else:
+                nonsyn += 1
+        s_cnt += syn / 3.0
+        n_cnt += nonsyn / 3.0
+    return s_cnt, n_cnt
+
+
 def nei_gojobori_dnds(nt1: str, nt2: str) -> tuple[float, float, float, float, float]:
-    """Nei-Gojobori (Jukes-Cantor corrected) pairwise dS, dN, and dN/dS on ungapped coding DNA."""
+    """Symmetric Nei-Gojobori (1986, Jukes-Cantor) dS, dN, and dN/dS excluding stop changes.
+
+    Averages per-codon potential sites across both sequences (`s_i = syn/3`,
+    `n_i = nonstop_nonsyn/3`) and averages all non-stop minimal evolutionary pathways
+    (1, 2, or 6 permutations for 1-, 2-, or 3-nucleotide codon differences).
+    """
     assert len(nt1) == len(nt2) and len(nt1) % 3 == 0
     sd = nd = s_sites = n_sites = 0.0
     for ci in range(0, len(nt1), 3):
         c1, c2 = nt1[ci : ci + 3], nt2[ci : ci + 3]
-        for bp in range(3):
-            syn_p = sum(
-                1
-                for alt in "ACGT"
-                if alt != c1[bp]
-                and CODON_TABLE[c1[:bp] + alt + c1[bp + 1 :]] != "*"
-                and CODON_TABLE[c1[:bp] + alt + c1[bp + 1 :]] == CODON_TABLE[c1]
-            )
-            s_sites += syn_p / 3.0
-            n_sites += (3 - syn_p) / 3.0
+        s1, n1 = _ng86_codon_sites(c1)
+        s2, n2 = _ng86_codon_sites(c2)
+        s_sites += 0.5 * (s1 + s2)
+        n_sites += 0.5 * (n1 + n2)
         if c1 == c2:
             continue
         diffs = [k for k in range(3) if c1[k] != c2[k]]
@@ -130,19 +151,30 @@ def nei_gojobori_dnds(nt1: str, nt2: str) -> tuple[float, float, float, float, f
                 sd += 1.0
             else:
                 nd += 1.0
-        elif len(diffs) == 2:
-            i1, i2 = diffs
-            ps = pn = 0
-            for first, second in ((i1, i2), (i2, i1)):
-                mid = list(c1)
-                mid[first] = c2[first]
-                mids = "".join(mid)
-                ps += int(CODON_TABLE[c1] == CODON_TABLE[mids]) + int(CODON_TABLE[mids] == CODON_TABLE[c2])
-                pn += int(CODON_TABLE[c1] != CODON_TABLE[mids]) + int(CODON_TABLE[mids] != CODON_TABLE[c2])
-            sd += ps / 2.0
-            nd += pn / 2.0
         else:
-            nd += 3.0
+            valid_paths = ps = pn = 0
+            for perm in permutations(diffs):
+                cur = list(c1)
+                stop_hit = False
+                path_s = path_n = 0
+                for step_i, pos in enumerate(perm):
+                    prev_aa = CODON_TABLE["".join(cur)]
+                    cur[pos] = c2[pos]
+                    cur_aa = CODON_TABLE["".join(cur)]
+                    if step_i < len(perm) - 1 and cur_aa == "*":
+                        stop_hit = True
+                        break
+                    if cur_aa == prev_aa:
+                        path_s += 1
+                    else:
+                        path_n += 1
+                if not stop_hit:
+                    valid_paths += 1
+                    ps += path_s
+                    pn += path_n
+            assert valid_paths > 0, f"No stop-free pathway between {c1} and {c2}"
+            sd += ps / valid_paths
+            nd += pn / valid_paths
     ps_r, pn_r = sd / s_sites, nd / n_sites
     ds = -0.75 * math.log(1.0 - 4.0 * ps_r / 3.0)
     dn = -0.75 * math.log(1.0 - 4.0 * pn_r / 3.0)
@@ -307,6 +339,8 @@ def verify_sequences_clade_and_evolution() -> tuple[str, str]:
             elif oid.endswith("000005"):
                 assert aa_id == 212
             _, _, ds, dn, w = nei_gojobori_dnds(s1003[:648], rot[:648])
+            _, _, _, _, w_rev = nei_gojobori_dnds(rot[:648], s1003[:648])
+            assert abs(w - w_rev) < 1e-12, f"Asymmetric NG86 on {oid}: {w} vs {w_rev}"
             dnds_vals.append(w)
             # Base-pair covariation check
             mp: dict[int, str] = {}
@@ -333,14 +367,14 @@ def verify_sequences_clade_and_evolution() -> tuple[str, str]:
             print(
                 f"    {oid[-6:]} ({r['experiment_id'].split('_')[1]:10s}) L={len(rot)} start=GTG "
                 f"difflib={d_pct:.2f}% NW={nw_pct:.2f}% AA={aa_id}/216({100*aa_id/216:.2f}%) "
-                f"dN/dS={w:.3f} bp(comp={comp},hemi={hemi},disr={disr}) up_stop={up_stop}"
+                f"dN/dS={w:.3f} (dS={ds:.4f},dN={dn:.4f}) bp(comp={comp},hemi={hemi},disr={disr}) up_stop={up_stop}"
             )
         else:
             print(
                 f"    {oid[-6:]} ({r['experiment_id'].split('_')[1]:10s}) L={len(rot)} start=GTG "
                 f"difflib={d_pct:.2f}% NW={nw_pct:.2f}% (1-nt fs @nt15 at 5.3x) up_stop={up_stop}"
             )
-    assert all(0.14 <= w <= 0.28 for w in dnds_vals)
+    assert abs(min(dnds_vals) - 0.1590) < 0.0005 and abs(max(dnds_vals) - 0.2894) < 0.0005
 
     # Verify Obelisk_Aindicus_1017nt vs top Cell 2024 AA relatives & vs 2014 reactor SRR1171183
     for r in clade_rows:
@@ -362,8 +396,10 @@ def verify_sequences_clade_and_evolution() -> tuple[str, str]:
             aa2 = "".join(CODON_TABLE[rot17[i : i + 3]] for i in range(0, 681, 3))
             aa_id17 = sum(a == b for a, b in zip(orf1017, aa2))
             _, _, ds17, dn17, w17 = nei_gojobori_dnds(s1017[:681], rot17[:681])
-            assert mism == 53 and aa_id17 == 211
-            print(f"  Obelisk_Aindicus_1017nt vs SRR1171183 (2014 SBR, 242.8x): {1017-mism}/1017 ({100*(1017-mism)/1017:.2f}%) | AA={aa_id17}/227 ({100*aa_id17/227:.2f}%) | dN/dS={w17:.3f}")
+            _, _, _, _, w17_rev = nei_gojobori_dnds(rot17[:681], s1017[:681])
+            assert abs(w17 - w17_rev) < 1e-12
+            assert mism == 53 and aa_id17 == 211 and abs(w17 - 0.2373) < 0.0005
+            print(f"  Obelisk_Aindicus_1017nt vs SRR1171183 (2014 SBR, 242.8x): {1017-mism}/1017 ({100*(1017-mism)/1017:.2f}%) | AA={aa_id17}/227 ({100*aa_id17/227:.2f}%) | dN/dS={w17:.3f} (dS={ds17:.4f},dN={dn17:.4f})")
 
     # Optional full 21,437-sequence sweep when full Stanford Cell 2024 TSVs are present locally.
     ref_dir = ROOT / "refs" / "Clustered_Obelisks"
@@ -690,7 +726,7 @@ def verify_phase2_and_organoids() -> None:
 
     org_recs = [json.loads(l) for l in (DATA / "scan_organoids_PRJNA788896.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
     org_ok = [r for r in org_recs if r["status"] == "ok"]
-    org_ss = [r for r in org_ok if r["best_known_ref"] == "Obelisk_000003_000001_000001|Ssanguinis"]
+    org_ss = [r for r in org_ok if r["best_known_ref"] == "Obelisk_000003_000001_000001|Ssanguinis" and r["known_kmer_hits_total"] > 0]
     assert len(org_ok) == 33 and len(org_ss) == 33
     print(f"  PRJNA788896 organoid index-hopping ctrl   : {len(org_ss)}/{len(org_ok)} ok runs trace-positive for Obelisk-S.s ({min(r['known_kmer_max_cov'] for r in org_ss):.1f}-{max(r['known_kmer_max_cov'] for r in org_ss):.1f}x)")
 
